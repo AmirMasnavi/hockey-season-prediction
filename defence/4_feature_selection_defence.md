@@ -5,7 +5,7 @@
 2. Selecting features on all seasons before splitting inflates Task (b) logistic PR-AUC on `EVAL` from `0.293` to `0.297`, proving why selection must stay inside the folds.
 3. For **Task (a)**, `Combined MI(18)->RFE(10)` with Lasso beats `All 27` on tuning (`0.6200` vs `0.6152` Spearman) and matches closely on evaluation (`0.5404` vs `0.5455`, Wilcoxon `p = 0.562`), while `Combined f_reg(18)->RFE(10)` also boosts Random Forest (`0.5653 -> 0.5747` on tuning).
 4. For **Task (b)**, keeping all `27` features with Gradient Boosting (`0.2992` tuning, `0.3315` evaluation PR-AUC) beats every reduced subset (`0.1764-0.2212` tuning), because coach-change signals are weak and distributed.
-5. For **Task (c)**, keeping all `15` features is best, and **model improvement** (`HGB 500, lr=0.05 + Goalie rule`) lowers MAE across all splits: `20.739 -> 20.654` (`TUNE`), `17.389 -> 17.350` (`EVAL`), and `15.330 -> 15.219` (`2009`, with Goalie MAE dropping `2.773 -> 2.271`).
+5. For **Task (c)**, keeping all `15` features is best, and **model improvement** (`HGB 500, lr=0.05 + Goalie rule`) lowers MAE against notebook 2's final model across all splits: `20.721 -> 20.654` (`TUNE`), `17.391 -> 17.350` (`EVAL`), and `15.357 -> 15.219` (`2009`, with Goalie MAE dropping `2.949 -> 2.271`).
 
 ## Section by section
 
@@ -38,5 +38,5 @@
 | Task (a) `TUNE` Spearman (`Combined MI->RFE` vs `All 27` Lasso) | `0.6200` vs `0.6152` |
 | Task (a) `EVAL` Spearman (`Combined MI->RFE` vs `All 27`, Wilcoxon) | `0.5404` vs `0.5455` (`p = 0.562`); `Combined f_reg->RFE` `0.5576` |
 | Task (b) `TUNE` / `EVAL` PR-AUC (`All 27 GB` vs best reduced) | `TUNE`: `0.2992` vs `0.2212`; `EVAL`: `0.3315` vs `0.2434` |
-| Task (c) `EVAL` MAE (`HGB 500 + Goalie rule` vs NB2 `HGB 300`) | `17.350` vs `17.389` |
-| Task (c) `2009` MAE (`HGB 500 + Goalie rule` vs NB2 `HGB 300`) | `15.219` vs `15.330` (Goalie: `2.271` vs `2.773`) |
+| Task (c) `EVAL` MAE (`HGB 500 + Goalie rule` vs NB2 final model) | `17.350` vs `17.391` |
+| Task (c) `2009` MAE (`HGB 500 + Goalie rule` vs NB2 final model) | `15.219` vs `15.357` (Goalie: `2.271` vs `2.949`) |
