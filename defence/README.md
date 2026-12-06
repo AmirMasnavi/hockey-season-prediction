@@ -6,6 +6,7 @@ Preparation for the presentation and the questions afterwards. One sheet per not
 - [2_regression_defence.md](2_regression_defence.md): task (a) team ranking and task (c) penalty minutes
 - [3_classification_defence.md](3_classification_defence.md): task (b) in-season coach changes
 - [4_feature_selection_defence.md](4_feature_selection_defence.md): filter, wrapper and combined feature selection (tasks a, b, c) plus task (c) goalie improvement
+- [5_test_2010_defence.md](5_test_2010_defence.md): predictions for the test season 2010 (all three tasks)
 
 Each sheet has:
 1. **The story in five lines**: what to say if you only get one minute.
