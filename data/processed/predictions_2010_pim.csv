@@ -1,0 +1,980 @@
+year,playerID,player,open_franchID,pos,pos_group,history,age,prev_gp,prev_pim,persistence,pred_pim
+2010,carcida01,Daniel Carcillo,PHI,L,forward,played in 2009,25.75,76.0,207.0,207.0,211.45
+2010,downist01,Steve Downie,TBL,R,forward,played in 2009,23.5,79.0,208.0,208.0,181.39
+2010,konopze01,Zenon Konopka,NYI,C,forward,played in 2009,29.75,74.0,265.0,265.0,158.15
+2010,janssca01,Cam Janssen,STL,R,forward,played in 2009,26.5,43.0,190.0,190.0,152.96
+2010,orrco01,Colton Orr,TOR,R,forward,played in 2009,28.58,82.0,239.0,239.0,150.62
+2010,stortza01,Zack Stortini,EDM,R,forward,played in 2009,25.08,77.0,155.0,155.0,146.13
+2010,carknma01,Matt Carkner,OTT,D,defence,played in 2009,29.92,81.0,190.0,190.0,140.74
+2010,crombbj01,B.J. Crombeen,STL,R,forward,played in 2009,25.25,79.0,168.0,168.0,139.85
+2010,prustbr01,Brandon Prust,NYR,L,forward,played in 2009,26.58,69.0,163.0,163.0,134.95
+2010,ottst01,Steve Ott,DAL,C,forward,played in 2009,28.17,73.0,153.0,153.0,127.32
+2010,bollja01,Jared Boll,CBS,R,forward,played in 2009,24.42,68.0,149.0,149.0,125.99
+2010,mcleoco01,Cody McLeod,COL,L,forward,played in 2009,26.33,74.0,138.0,138.0,124.91
+2010,averyse01,Sean Avery,NYR,C,forward,played in 2009,30.5,69.0,160.0,160.0,123.84
+2010,eagerbe01,Ben Eager,WPG,L,forward,played in 2009,26.75,60.0,120.0,120.0,122.38
+2010,neilch01,Chris Neil,OTT,R,forward,played in 2009,31.33,68.0,175.0,175.0,115.8
+2010,clarkda03,David Clarkson,NJD,R,forward,played in 2009,26.58,46.0,85.0,85.0,115.02
+2010,hartnsc01,Scott Hartnell,PHI,R,forward,played in 2009,28.5,81.0,155.0,155.0,114.12
+2010,rypieri01,Rick Rypien,VAN,C,forward,played in 2009,26.42,69.0,126.0,126.0,112.57
+2010,hordida01,Darcy Hordichuk,FLO,L,forward,played in 2009,30.17,56.0,142.0,142.0,112.41
+2010,staubbr01,Brad Staubitz,MIN,R,forward,played in 2009,26.25,47.0,110.0,110.0,112.11
+2010,brownmi02,Mike Brown,TOR,R,forward,played in 2009,25.33,75.0,106.0,106.0,110.63
+2010,bissopa01,Paul Bissonnette,PHO,L,forward,played in 2009,25.58,41.0,117.0,117.0,109.19
+2010,boogade01,Derek Boogaard,NYR,L,forward,played in 2009,28.33,57.0,105.0,105.0,109.14
+2010,parroge01,George Parros,ANA,R,forward,played in 2009,30.83,57.0,136.0,136.0,104.09
+2010,burroal01,Alexandre Burrows,VAN,L,forward,played in 2009,29.5,82.0,121.0,121.0,102.59
+2010,barchkr01,Krys Barch,DAL,R,forward,played in 2009,30.58,63.0,130.0,130.0,101.48
+2010,ivanara01,Raitis Ivanans,CAL,L,forward,played in 2009,31.75,61.0,136.0,136.0,97.24
+2010,backeda01,David Backes,STL,R,forward,played in 2009,26.42,79.0,106.0,106.0,97.02
+2010,jackmti01,Tim Jackman,CAL,R,forward,played in 2009,28.92,54.0,98.0,98.0,96.5
+2010,godarer01,Eric Godard,PIT,R,forward,played in 2009,30.58,45.0,76.0,76.0,94.6
+2010,mclarfr01,Frazer McLaren,SJS,L,forward,played in 2009,23.0,23.0,54.0,54.0,94.46
+2010,dorsede01,Derek Dorsett,CBS,R,forward,played in 2009,23.83,51.0,105.0,105.0,93.82
+2010,brooksh01,Sheldon Brookbank,ANA,D,defence,played in 2009,30.0,66.0,114.0,114.0,92.84
+2010,kocida01,David Koci,COL,D,defence,played in 2009,29.42,43.0,84.0,84.0,92.79
+2010,thornsh01,Shawn Thornton,BOS,R,forward,played in 2009,33.25,74.0,141.0,141.0,92.63
+2010,vorosaa01,Aaron Voros,ANA,L,forward,played in 2009,29.25,41.0,89.0,89.0,92.39
+2010,sestito01,Tom Sestito,CBS,L,forward,played in 2009,23.08,3.0,7.0,7.0,92.32
+2010,ruutuja01,Jarkko Ruutu,OTT,L,forward,played in 2009,35.17,82.0,121.0,121.0,90.69
+2010,kaletpa01,Patrick Kaleta,BUF,R,forward,played in 2009,24.33,55.0,89.0,89.0,90.16
+2010,byfugdu01,Dustin Byfuglien,WPG,D,defence,played in 2009,25.58,82.0,94.0,94.0,89.67
+2010,glassta01,Tanner Glass,VAN,L,forward,played in 2009,26.92,67.0,115.0,115.0,88.95
+2010,obriesh01,Shane O'Brien,NAS,D,defence,played in 2009,27.17,65.0,79.0,79.0,88.55
+2010,winchbr01,Brad Winchester,STL,L,forward,played in 2009,29.58,64.0,108.0,108.0,88.32
+2010,clowery01,Ryane Clowe,SJS,L,forward,played in 2009,28.08,82.0,131.0,131.0,87.27
+2010,boulter01,Eric Boulton,WPG,L,forward,played in 2009,34.17,62.0,113.0,113.0,87.25
+2010,ruppmi01,Mike Rupp,PIT,C,forward,played in 2009,30.75,81.0,120.0,120.0,86.79
+2010,simmowa01,Wayne Simmonds,LAK,R,forward,played in 2009,22.17,78.0,116.0,116.0,86.64
+2010,suttoan01,Andy Sutton,ANA,D,defence,played in 2009,35.58,72.0,107.0,107.0,86.62
+2010,scottjo01,John Scott,CHI,D,defence,played in 2009,28.08,51.0,90.0,90.0,85.37
+2010,shelljo01,Jody Shelley,PHI,L,forward,played in 2009,34.67,57.0,115.0,115.0,85.03
+2010,bodietr01,Troy Bodie,ANA,R,forward,played in 2009,25.75,44.0,80.0,80.0,84.96
+2010,obyrnry01,Ryan O'Byrne,MTL,D,defence,played in 2009,26.25,55.0,74.0,74.0,84.75
+2010,ducomi01,Mike Duco,FLO,L,forward,played in 2009,23.25,10.0,50.0,50.0,84.18
+2010,perryco01,Corey Perry,ANA,R,forward,played in 2009,25.42,82.0,111.0,111.0,84.04
+2010,peckhth01,Theo Peckham,EDM,D,defence,played in 2009,22.92,15.0,43.0,43.0,83.76
+2010,biekske01,Kevin Bieksa,VAN,D,defence,played in 2009,29.33,55.0,85.0,85.0,83.57
+2010,jackmba01,Barret Jackman,STL,D,defence,played in 2009,29.58,66.0,81.0,81.0,83.46
+2010,erskijo01,John Erskine,WAS,D,defence,played in 2009,30.33,50.0,66.0,66.0,83.16
+2010,ashamar01,Arron Asham,PIT,R,forward,played in 2009,32.5,72.0,126.0,126.0,82.84
+2010,letoupi01,Pierre-Luc Letourneau-Leblond,NJD,R,forward,played in 2009,25.33,27.0,48.0,48.0,79.51
+2010,phanedi01,Dion Phaneuf,TOR,D,defence,played in 2009,25.5,81.0,83.0,83.0,79.18
+2010,kostoto01,Tom Kostopoulos,CAR,R,forward,played in 2009,31.75,82.0,106.0,106.0,78.92
+2010,walkema01,Matt Walker,PHI,D,defence,played in 2009,30.5,66.0,90.0,90.0,78.79
+2010,gillitr01,Trevor Gillies,NYI,L,forward,played in 2009,31.75,14.0,75.0,75.0,78.42
+2010,thorbch01,Chris Thorburn,WPG,C,forward,played in 2009,27.33,76.0,89.0,89.0,77.72
+2010,allenbr01,Bryan Allen,FLO,D,defence,played in 2009,30.17,74.0,99.0,99.0,77.4
+2010,cookema01,Matt Cooke,PIT,L,forward,played in 2009,32.08,79.0,106.0,106.0,76.68
+2010,greenma01,Matt Greene,LAK,D,defence,played in 2009,27.42,75.0,83.0,83.0,76.49
+2010,charazd01,Zdeno Chara,BOS,D,defence,played in 2009,33.58,80.0,87.0,87.0,76.3
+2010,jacquje01,Jean-Francois Jacques,EDM,L,forward,played in 2009,25.5,49.0,78.0,78.0,75.93
+2010,malkiev01,Evgeni Malkin,PIT,C,forward,played in 2009,24.25,67.0,100.0,100.0,75.91
+2010,mayerja01,Jamal Mayers,SJS,R,forward,played in 2009,36.0,71.0,131.0,131.0,75.9
+2010,montast01,Steve Montador,BUF,D,defence,played in 2009,30.83,78.0,75.0,75.0,75.74
+2010,vandeji01,Jim Vandermeer,EDM,D,defence,played in 2009,30.67,62.0,60.0,60.0,73.88
+2010,morrobr01,Brenden Morrow,DAL,L,forward,played in 2009,31.75,76.0,69.0,69.0,73.86
+2010,chimeja01,Jason Chimera,WAS,L,forward,played in 2009,31.42,78.0,98.0,98.0,73.63
+2010,boyntni01,Nick Boynton,CHI,D,defence,played in 2009,31.75,49.0,71.0,71.0,73.51
+2010,hedmavi01,Victor Hedman,TBL,D,defence,played in 2009,19.83,74.0,79.0,79.0,73.3
+2010,getzlry01,Ryan Getzlaf,ANA,C,forward,played in 2009,25.42,66.0,79.0,79.0,73.05
+2010,mairad01,Adam Mair,NJD,C,forward,played in 2009,31.67,69.0,73.0,73.0,72.96
+2010,alberan01,Andrew Alberts,VAN,D,defence,played in 2009,29.33,76.0,87.0,87.0,72.37
+2010,gaustpa01,Paul Gaustad,BUF,C,forward,played in 2009,28.67,65.0,82.0,82.0,72.22
+2010,ballake01,Keith Ballard,VAN,D,defence,played in 2009,27.92,82.0,88.0,88.0,71.55
+2010,rosehja01,Jay Rosehill,TOR,D,defence,played in 2009,25.25,15.0,67.0,67.0,71.3
+2010,hendrma01,Matt Hendricks,WAS,C,forward,played in 2009,29.33,56.0,74.0,74.0,71.29
+2010,keslery01,Ryan Kesler,VAN,C,forward,played in 2009,26.17,82.0,104.0,104.0,71.09
+2010,barkeca01,Cam Barker,MIN,D,defence,played in 2009,24.5,70.0,68.0,68.0,70.91
+2010,haleymi01,Michael Haley,NYI,C,forward,played in 2009,24.58,2.0,9.0,9.0,70.18
+2010,mccabbr01,Bryan McCabe,FLO,D,defence,played in 2009,35.33,82.0,83.0,83.0,69.95
+2010,suthebr01,Brian Sutherby,DAL,C,forward,played in 2009,28.58,46.0,66.0,66.0,69.77
+2010,blundmi01,Michael Blunden,CBS,R,forward,played in 2009,23.83,40.0,59.0,59.0,69.45
+2010,stuarma01,Mark Stuart,BOS,D,defence,played in 2009,26.5,56.0,80.0,80.0,68.76
+2010,lucicmi01,Milan Lucic,BOS,L,forward,played in 2009,22.33,50.0,44.0,44.0,68.56
+2010,belakwa01,Wade Belak,NAS,D,defence,played in 2009,34.25,39.0,58.0,58.0,68.37
+2010,commomi01,Mike Commodore,CBS,D,defence,played in 2009,30.92,57.0,62.0,62.0,67.61
+2010,hanzama01,Martin Hanzal,PHO,C,forward,played in 2009,23.67,81.0,104.0,104.0,67.58
+2010,crosbsi01,Sidney Crosby,PIT,C,forward,played in 2009,23.17,81.0,71.0,71.0,67.36
+2010,nichosc01,Scott Nichol,SJS,C,forward,played in 2009,35.83,79.0,72.0,72.0,66.92
+2010,ovechal01,Alex Ovechkin,WAS,L,forward,played in 2009,25.08,72.0,89.0,89.0,66.35
+2010,orpikbr01,Brooks Orpik,PIT,D,defence,played in 2009,30.08,73.0,64.0,64.0,65.96
+2010,quincky01,Kyle Quincey,COL,D,defence,played in 2009,25.17,79.0,76.0,76.0,65.83
+2010,komismi01,Mike Komisarek,TOR,D,defence,played in 2009,28.75,34.0,40.0,40.0,65.59
+2010,harrija01,Jay Harrison,CAR,D,defence,played in 2009,27.92,38.0,50.0,50.0,65.44
+2010,giordma01,Mark Giordano,CAL,D,defence,played in 2009,27.0,82.0,81.0,81.0,64.95
+2010,richami02,Mike Richards,PHI,C,forward,played in 2009,25.67,82.0,79.0,79.0,64.78
+2010,bourqre01,Rene Bourque,CAL,L,forward,played in 2009,28.83,73.0,88.0,88.0,64.57
+2010,stewach02,Chris Stewart,COL,R,forward,played in 2009,23.0,77.0,73.0,73.0,64.57
+2010,rivetcr01,Craig Rivet,BUF,D,defence,played in 2009,36.08,78.0,100.0,100.0,64.28
+2010,wisnija01,James Wisniewski,NYI,D,defence,played in 2009,26.67,69.0,56.0,56.0,64.24
+2010,fistrma01,Mark Fistric,DAL,D,defence,played in 2009,24.33,67.0,69.0,69.0,64.01
+2010,jovaned01,Ed Jovanovski,PHO,D,defence,played in 2009,34.33,66.0,55.0,55.0,63.87
+2010,moentr01,Travis Moen,MTL,L,forward,played in 2009,28.5,81.0,57.0,57.0,63.75
+2010,kubinpa01,Pavel Kubina,TBL,D,defence,played in 2009,33.5,76.0,66.0,66.0,62.87
+2010,lessafr01,Francis Lessard,OTT,D,defence,back after a gap,31.42,,,,62.8
+2010,bertuto01,Todd Bertuzzi,DET,R,forward,played in 2009,35.67,82.0,80.0,80.0,62.74
+2010,malonry01,Ryan Malone,TBL,L,forward,played in 2009,30.83,69.0,68.0,68.0,62.64
+2010,regehro01,Robyn Regehr,CAL,D,defence,played in 2009,30.5,81.0,80.0,80.0,62.49
+2010,murrado01,Douglas Murray,SJS,D,defence,played in 2009,30.58,79.0,66.0,66.0,62.35
+2010,johnser01,Erik Johnson,STL,D,defence,played in 2009,22.58,79.0,79.0,79.0,62.08
+2010,seabrbr01,Brent Seabrook,CHI,D,defence,played in 2009,25.5,78.0,59.0,59.0,61.73
+2010,pitkajo01,Joni Pitkanen,CAR,D,defence,played in 2009,27.08,71.0,72.0,72.0,61.39
+2010,saricco01,Cory Sarich,CAL,D,defence,played in 2009,32.17,57.0,58.0,58.0,61.35
+2010,whitnry01,Ryan Whitney,EDM,D,defence,played in 2009,27.67,81.0,70.0,70.0,61.35
+2010,morrish01,Shaone Morrisonn,BUF,D,defence,played in 2009,27.83,68.0,68.0,68.0,60.69
+2010,dubinbr01,Brandon Dubinsky,NYR,C,forward,played in 2009,24.5,69.0,54.0,54.0,60.6
+2010,ryanbo01,Bobby Ryan,ANA,R,forward,played in 2009,23.58,81.0,81.0,81.0,60.3
+2010,lapiema01,Maxim Lapierre,MTL,C,forward,played in 2009,25.58,76.0,61.0,61.0,60.07
+2010,gleasti01,Tim Gleason,CAR,D,defence,played in 2009,27.75,61.0,78.0,78.0,59.96
+2010,brouwtr01,Troy Brouwer,CHI,R,forward,played in 2009,25.17,78.0,66.0,66.0,59.81
+2010,seminal01,Alexander Semin,WAS,L,forward,played in 2009,26.58,73.0,66.0,66.0,59.51
+2010,ruututu01,Tuomo Ruutu,CAR,C,forward,played in 2009,27.67,54.0,50.0,50.0,58.72
+2010,hnidysh01,Shane Hnidy,BOS,D,defence,played in 2009,34.92,70.0,66.0,66.0,58.66
+2010,liffida01,David Liffiton,COL,D,defence,back after a gap,26.0,,,,58.6
+2010,cluttca01,Cal Clutterbuck,MIN,R,forward,played in 2009,22.92,74.0,52.0,52.0,58.6
+2010,kingdj01,D.J. King,WAS,L,forward,played in 2009,26.75,12.0,33.0,33.0,58.45
+2010,coburbr01,Braydon Coburn,PHI,D,defence,played in 2009,25.67,81.0,54.0,54.0,58.35
+2010,jokinol01,Olli Jokinen,CAL,C,forward,played in 2009,31.83,82.0,75.0,75.0,58.01
+2010,bogosza01,Zach Bogosian,WPG,D,defence,played in 2009,20.25,81.0,61.0,61.0,57.96
+2010,rozsimi01,Michal Rozsival,NYR,D,defence,played in 2009,32.08,82.0,78.0,78.0,57.92
+2010,kaneev01,Evander Kane,WPG,C,forward,played in 2009,19.17,66.0,62.0,62.0,57.88
+2010,upshasc01,Scottie Upshall,PHO,R,forward,played in 2009,27.0,49.0,50.0,50.0,57.62
+2010,prongch01,Chris Pronger,PHI,D,defence,played in 2009,36.0,82.0,79.0,79.0,57.6
+2010,johnsja02,Jack Johnson,LAK,D,defence,played in 2009,23.75,80.0,48.0,48.0,57.38
+2010,tootojo01,Jordin Tootoo,NAS,R,forward,played in 2009,27.67,51.0,40.0,40.0,56.98
+2010,moreaet01,Ethan Moreau,CBS,L,forward,played in 2009,35.08,76.0,62.0,62.0,56.95
+2010,nashri01,Rick Nash,CBS,L,forward,played in 2009,26.33,76.0,58.0,58.0,56.9
+2010,methoma01,Marc Methot,CBS,D,defence,played in 2009,25.33,60.0,51.0,51.0,56.86
+2010,thompna01,Nate Thompson,TBL,C,forward,played in 2009,26.0,71.0,56.0,56.0,56.69
+2010,armstco01,Colby Armstrong,TOR,R,forward,played in 2009,27.92,79.0,61.0,61.0,56.43
+2010,gillha01,Hal Gill,MTL,D,defence,played in 2009,35.5,68.0,68.0,68.0,56.33
+2010,chipcky01,Kyle Chipchura,ANA,C,forward,played in 2009,24.67,74.0,72.0,72.0,56.24
+2010,nystrer01,Eric Nystrom,MIN,L,forward,played in 2009,27.67,82.0,54.0,54.0,56.1
+2010,greenmi03,Mike Green,WAS,D,defence,played in 2009,25.0,75.0,54.0,54.0,55.72
+2010,adamscr01,Craig Adams,PIT,R,forward,played in 2009,33.5,82.0,72.0,72.0,55.24
+2010,odonnse01,Sean O'Donnell,PHI,D,defence,played in 2009,39.0,78.0,70.0,70.0,55.18
+2010,robidst01,Stephane Robidas,DAL,D,defence,played in 2009,33.58,82.0,70.0,70.0,55.16
+2010,boylebr01,Brian Boyle,NYR,C,forward,played in 2009,25.83,71.0,47.0,47.0,55.01
+2010,heatlda01,Dany Heatley,SJS,R,forward,played in 2009,29.75,82.0,54.0,54.0,54.54
+2010,thornjo01,Joe Thornton,SJS,C,forward,played in 2009,31.25,79.0,54.0,54.0,54.51
+2010,staiost01,Steve Staios,CAL,D,defence,played in 2009,37.25,58.0,75.0,75.0,54.49
+2010,martima02,Matt Martin,NYI,L,forward,played in 2009,21.42,5.0,26.0,26.0,54.42
+2010,fishemi01,Mike Fisher,OTT,C,forward,played in 2009,30.33,79.0,59.0,59.0,54.27
+2010,schenlu01,Luke Schenn,TOR,D,defence,played in 2009,20.92,79.0,50.0,50.0,54.16
+2010,marapa01,Paul Mara,ANA,D,defence,played in 2009,31.08,42.0,48.0,48.0,54.08
+2010,yonkmno01,Nolan Yonkman,PHO,D,defence,back after a gap,29.5,,,,53.63
+2010,suterry01,Ryan Suter,NAS,D,defence,played in 2009,25.75,82.0,48.0,48.0,53.48
+2010,mitchwi01,Willie Mitchell,LAK,D,defence,played in 2009,33.5,48.0,48.0,48.0,53.4
+2010,meszaan01,Andrej Meszaros,PHI,D,defence,played in 2009,25.0,81.0,50.0,50.0,53.31
+2010,campbgr01,Gregory Campbell,BOS,C,forward,played in 2009,26.83,60.0,53.0,53.0,53.28
+2010,scatcda01,Dave Scatchard,STL,C,forward,played in 2009,34.67,16.0,17.0,17.0,53.05
+2010,zidlima01,Marek Zidlicky,MIN,D,defence,played in 2009,33.67,78.0,67.0,67.0,53.01
+2010,staaler01,Eric Staal,CAR,C,forward,played in 2009,26.0,70.0,68.0,68.0,52.98
+2010,doughdr01,Drew Doughty,LAK,D,defence,played in 2009,20.83,82.0,54.0,54.0,52.92
+2010,keithdu01,Duncan Keith,CHI,D,defence,played in 2009,27.25,82.0,51.0,51.0,52.9
+2010,kovalil01,Ilya Kovalchuk,NJD,L,forward,played in 2009,27.5,76.0,53.0,53.0,52.83
+2010,hortona01,Nathan Horton,BOS,C,forward,played in 2009,25.42,65.0,42.0,42.0,52.68
+2010,lecavvi01,Vincent Lecavalier,TBL,C,forward,played in 2009,30.5,82.0,63.0,63.0,52.66
+2010,lepissa01,Sami Lepisto,PHO,D,defence,played in 2009,26.0,66.0,60.0,60.0,52.52
+2010,macinst01,Steve MacIntyre,EDM,L,forward,played in 2009,30.17,22.0,24.0,24.0,52.4
+2010,beginst01,Steve Begin,NAS,C,forward,played in 2009,32.33,77.0,53.0,53.0,52.35
+2010,nealja01,James Neal,DAL,L,forward,played in 2009,23.08,78.0,64.0,64.0,52.01
+2010,brierda01,Danny Briere,PHI,C,forward,played in 2009,33.0,75.0,71.0,71.0,51.95
+2010,browndu01,Dustin Brown,LAK,R,forward,played in 2009,25.92,82.0,41.0,41.0,51.64
+2010,webersh01,Shea Weber,NAS,D,defence,played in 2009,25.17,78.0,36.0,36.0,51.22
+2010,boyleda01,Dan Boyle,SJS,D,defence,played in 2009,34.25,76.0,70.0,70.0,51.12
+2010,ponikal01,Alexei Ponikarovsky,LAK,L,forward,played in 2009,30.5,77.0,61.0,61.0,51.1
+2010,strudja01,Jason Strudwick,EDM,D,defence,played in 2009,35.25,72.0,50.0,50.0,50.88
+2010,whiteco01,Colin White,NJD,D,defence,played in 2009,32.83,81.0,46.0,46.0,50.62
+2010,antroni01,Nik Antropov,WPG,C,forward,played in 2009,30.67,76.0,44.0,44.0,50.61
+2010,breweer01,Eric Brewer,STL,D,defence,played in 2009,31.5,59.0,46.0,46.0,50.57
+2010,koivumi01,Mikko Koivu,MIN,C,forward,played in 2009,27.58,80.0,50.0,50.0,50.5
+2010,bouwmja01,Jay Bouwmeester,CAL,D,defence,played in 2009,27.08,82.0,48.0,48.0,50.39
+2010,tyutife01,Fedor Tyutin,CBS,D,defence,played in 2009,27.25,80.0,49.0,49.0,50.37
+2010,footead01,Adam Foote,COL,D,defence,played in 2009,39.25,67.0,64.0,64.0,50.11
+2010,poweda01,Darroll Powe,PHI,C,forward,played in 2009,25.33,63.0,54.0,54.0,50.06
+2010,ohlunma01,Mattias Ohlund,TBL,D,defence,played in 2009,34.08,67.0,59.0,59.0,50.04
+2010,slateji01,Jim Slater,WPG,C,forward,played in 2009,27.83,61.0,60.0,60.0,49.95
+2010,hamhuda01,Dan Hamhuis,VAN,D,defence,played in 2009,27.83,78.0,49.0,49.0,49.76
+2010,clarkch01,Chris Clark,CBS,R,forward,played in 2009,34.58,74.0,48.0,48.0,49.39
+2010,laddan01,Andrew Ladd,WPG,L,forward,played in 2009,24.83,82.0,67.0,67.0,48.94
+2010,fosteku01,Kurtis Foster,EDM,D,defence,played in 2009,28.92,71.0,48.0,48.0,48.93
+2010,stollja01,Jarret Stoll,LAK,C,forward,played in 2009,28.33,73.0,40.0,40.0,48.68
+2010,boychjo01,Johnny Boychuk,BOS,D,defence,played in 2009,26.75,51.0,43.0,43.0,48.63
+2010,vanekth01,Thomas Vanek,BUF,L,forward,played in 2009,26.75,71.0,42.0,42.0,48.28
+2010,volchan01,Anton Volchenkov,NJD,D,defence,played in 2009,28.67,64.0,38.0,38.0,48.27
+2010,pardyad01,Adam Pardy,CAL,D,defence,played in 2009,26.42,57.0,48.0,48.0,47.99
+2010,ehrhoch01,Christian Ehrhoff,VAN,D,defence,played in 2009,28.25,80.0,42.0,42.0,47.99
+2010,toewsjo01,Jonathan Toews,CHI,C,forward,played in 2009,22.5,76.0,47.0,47.0,47.97
+2010,glenccu01,Curtis Glencross,CAL,L,forward,played in 2009,27.83,67.0,58.0,58.0,47.94
+2010,fraseco01,Colin Fraser,EDM,C,forward,played in 2009,25.75,70.0,44.0,44.0,47.93
+2010,staaljo01,Jordan Staal,PIT,C,forward,played in 2009,22.08,82.0,57.0,57.0,47.84
+2010,kleslro01,Rostislav Klesla,CBS,D,defence,played in 2009,28.58,26.0,26.0,26.0,47.64
+2010,smabyma01,Matt Smaby,TBL,D,defence,played in 2009,26.0,33.0,27.0,27.0,47.51
+2010,correma01,Matthew Corrente,NJD,D,defence,played in 2009,22.58,12.0,24.0,24.0,47.4
+2010,perroda01,David Perron,STL,L,forward,played in 2009,22.42,82.0,60.0,60.0,47.37
+2010,stonecl01,Clayton Stoner,MIN,D,defence,played in 2009,25.67,8.0,12.0,12.0,47.22
+2010,wallini01,Niclas Wallin,SJS,D,defence,played in 2009,35.67,70.0,49.0,49.0,46.76
+2010,foligni01,Nick Foligno,OTT,L,forward,played in 2009,23.0,61.0,53.0,53.0,46.74
+2010,bergese01,Sean Bergenheim,TBL,L,forward,played in 2009,26.67,63.0,45.0,45.0,46.47
+2010,iginlja01,Jarome Iginla,CAL,R,forward,played in 2009,33.25,82.0,58.0,58.0,46.2
+2010,bradlma01,Matt Bradley,WAS,R,forward,played in 2009,32.33,77.0,47.0,47.0,46.08
+2010,kunitch01,Chris Kunitz,PIT,L,forward,played in 2009,31.08,50.0,39.0,39.0,46.04
+2010,polakro01,Roman Polak,STL,D,defence,played in 2009,24.5,78.0,59.0,59.0,45.9
+2010,staalma01,Marc Staal,NYR,D,defence,played in 2009,23.75,82.0,44.0,44.0,45.78
+2010,kovalal01,Alex Kovalev,OTT,R,forward,played in 2009,37.67,77.0,54.0,54.0,45.46
+2010,hamrlro01,Roman Hamrlik,MTL,D,defence,played in 2009,36.5,75.0,56.0,56.0,45.44
+2010,mashibr01,Brandon Mashinter,SJS,L,forward,rookie,22.08,,,,44.93
+2010,kotalal01,Ales Kotalik,CAL,R,forward,played in 2009,31.83,71.0,67.0,67.0,44.92
+2010,bouilfr01,Francis Bouillon,NAS,D,defence,played in 2009,35.0,81.0,50.0,50.0,44.91
+2010,letankr01,Kris Letang,PIT,D,defence,played in 2009,23.5,73.0,51.0,51.0,44.72
+2010,yandlke01,Keith Yandle,PHO,D,defence,played in 2009,24.08,82.0,45.0,45.0,44.57
+2010,segalbr01,Brandon Segal,DAL,R,forward,played in 2009,27.25,44.0,38.0,38.0,44.22
+2010,cartery01,Ryan Carter,ANA,C,forward,played in 2009,27.17,38.0,31.0,31.0,44.06
+2010,morride01,Derek Morris,PHO,D,defence,played in 2009,32.17,76.0,37.0,37.0,43.98
+2010,smithje01,Jerred Smithson,NAS,C,forward,played in 2009,31.67,69.0,54.0,54.0,43.93
+2010,phillch02,Chris Phillips,OTT,D,defence,played in 2009,32.58,82.0,45.0,45.0,43.68
+2010,macarcl01,Clarke MacArthur,TOR,L,forward,played in 2009,25.5,81.0,49.0,49.0,43.67
+2010,spaceja01,Jaroslav Spacek,MTL,D,defence,played in 2009,36.67,74.0,50.0,50.0,43.66
+2010,smidla01,Ladislav Smid,EDM,D,defence,played in 2009,24.67,51.0,39.0,39.0,43.64
+2010,gomezsc01,Scott Gomez,MTL,C,forward,played in 2009,30.83,78.0,60.0,60.0,43.64
+2010,doansh01,Shane Doan,PHO,R,forward,played in 2009,34.0,82.0,41.0,41.0,43.48
+2010,hornqpa01,Patric Hornqvist,NAS,R,forward,played in 2009,23.75,80.0,40.0,40.0,43.46
+2010,pennedu01,Dustin Penner,EDM,R,forward,played in 2009,28.08,82.0,38.0,38.0,43.44
+2010,edleral01,Alexander Edler,VAN,D,defence,played in 2009,24.5,76.0,40.0,40.0,43.43
+2010,langeja01,Jamie Langenbrunner,NJD,R,forward,played in 2009,35.25,81.0,44.0,44.0,43.34
+2010,frolimi01,Michael Frolik,FLO,C,forward,played in 2009,22.67,82.0,43.0,43.0,43.25
+2010,staffdr01,Drew Stafford,BUF,R,forward,played in 2009,25.0,71.0,35.0,35.0,43.24
+2010,wheelbl01,Blake Wheeler,BOS,R,forward,played in 2009,24.17,82.0,53.0,53.0,43.23
+2010,simjo01,Jon Sim,NYI,L,forward,played in 2009,33.08,77.0,44.0,44.0,43.18
+2010,brassde01,Derick Brassard,CBS,C,forward,played in 2009,23.08,79.0,48.0,48.0,43.05
+2010,stastpa01,Paul Stastny,COL,C,forward,played in 2009,24.83,81.0,50.0,50.0,42.97
+2010,williju01,Justin Williams,LAK,R,forward,played in 2009,29.0,49.0,39.0,39.0,42.93
+2010,samuemi01,Mikael Samuelsson,VAN,R,forward,played in 2009,33.83,74.0,64.0,64.0,42.8
+2010,stamkst01,Steven Stamkos,TBL,C,forward,played in 2009,20.67,82.0,38.0,38.0,42.73
+2010,mcardke01,Kenndal McArdle,FLO,L,forward,played in 2009,23.75,19.0,29.0,29.0,42.68
+2010,whiteia01,Ian White,CAL,D,defence,played in 2009,26.33,83.0,51.0,51.0,42.64
+2010,royde01,Derek Roy,BUF,C,forward,played in 2009,27.42,80.0,48.0,48.0,42.63
+2010,niedero01,Rob Niedermayer,BUF,C,forward,played in 2009,35.83,71.0,45.0,45.0,42.4
+2010,carteje01,Jeff Carter,PHI,C,forward,played in 2009,25.75,74.0,38.0,38.0,42.37
+2010,royma01,Mathieu Roy,TBL,D,defence,played in 2009,27.17,31.0,17.0,17.0,42.34
+2010,colaica01,Carlo Colaiacovo,STL,D,defence,played in 2009,27.75,67.0,60.0,60.0,42.15
+2010,daleytr01,Trevor Daley,DAL,D,defence,played in 2009,27.0,77.0,25.0,25.0,42.15
+2010,poulibe01,Benoit Pouliot,MTL,L,forward,played in 2009,24.08,53.0,43.0,43.0,42.06
+2010,ericsjo01,Jonathan Ericsson,DET,D,defence,played in 2009,26.58,62.0,44.0,44.0,41.99
+2010,plekato01,Tomas Plekanec,MTL,C,forward,played in 2009,28.0,82.0,50.0,50.0,41.97
+2010,hollwry01,Ryan Hollweg,PHO,C,forward,back after a gap,27.5,,,,41.95
+2010,halpeje01,Jeff Halpern,MTL,C,forward,played in 2009,34.42,71.0,39.0,39.0,41.88
+2010,bennja01,Jamie Benn,DAL,L,forward,played in 2009,21.25,82.0,45.0,45.0,41.8
+2010,backsni02,Nicklas Backstrom,WAS,C,forward,played in 2009,22.92,82.0,50.0,50.0,41.74
+2010,aucoiad01,Adrian Aucoin,PHO,D,defence,played in 2009,37.25,82.0,56.0,56.0,41.64
+2010,verstkr01,Kris Versteeg,TOR,R,forward,played in 2009,24.42,79.0,35.0,35.0,41.63
+2010,frasema01,Mark Fraser,NJD,D,defence,played in 2009,24.08,61.0,36.0,36.0,41.58
+2010,emingst01,Steve Eminger,NYR,D,defence,played in 2009,27.0,63.0,30.0,30.0,41.55
+2010,romeaa01,Aaron Rome,VAN,D,defence,played in 2009,27.08,49.0,24.0,24.0,41.5
+2010,prossna01,Nate Prosser,MIN,D,defence,played in 2009,24.42,3.0,8.0,8.0,41.46
+2010,potito01,Tom Poti,WAS,D,defence,played in 2009,33.58,70.0,42.0,42.0,41.43
+2010,gorgejo01,Josh Gorges,MTL,D,defence,played in 2009,26.17,82.0,39.0,39.0,41.38
+2010,fiddlve01,Vern Fiddler,PHO,C,forward,played in 2009,30.42,76.0,46.0,46.0,41.34
+2010,hilleja01,Jack Hillen,NYI,D,defence,played in 2009,24.75,69.0,44.0,44.0,41.21
+2010,pyattta01,Taylor Pyatt,PHO,L,forward,played in 2009,29.17,74.0,39.0,39.0,41.19
+2010,leachja02,Jay Leach,NJD,D,defence,played in 2009,31.08,35.0,25.0,25.0,41.14
+2010,lombama01,Matthew Lombardi,NAS,C,forward,played in 2009,28.58,78.0,36.0,36.0,41.14
+2010,sharppa01,Patrick Sharp,CHI,C,forward,played in 2009,28.83,82.0,28.0,28.0,41.09
+2010,holmsto01,Tomas Holmstrom,DET,L,forward,played in 2009,37.75,68.0,60.0,60.0,40.66
+2010,widemde01,Dennis Wideman,FLO,D,defence,played in 2009,27.58,76.0,34.0,34.0,40.65
+2010,wilsory01,Ryan Wilson,COL,D,defence,played in 2009,23.67,61.0,36.0,36.0,40.39
+2010,stralan01,Anton Stralman,CBS,D,defence,played in 2009,24.17,73.0,37.0,37.0,40.3
+2010,sedinhe01,Henrik Sedin,VAN,C,forward,played in 2009,30.08,82.0,48.0,48.0,40.2
+2010,torrera01,Raffi Torres,VAN,L,forward,played in 2009,29.0,74.0,34.0,34.0,40.16
+2010,smythry01,Ryan Smyth,LAK,L,forward,played in 2009,34.67,67.0,42.0,42.0,40.16
+2010,callary01,Ryan Callahan,NYR,R,forward,played in 2009,25.58,77.0,48.0,48.0,40.15
+2010,gaborma01,Marian Gaborik,NYR,R,forward,played in 2009,28.67,76.0,37.0,37.0,40.1
+2010,belesma01,Matt Beleskey,ANA,L,forward,played in 2009,22.33,60.0,35.0,35.0,40.06
+2010,comeabl01,Blake Comeau,NYI,R,forward,played in 2009,24.67,61.0,40.0,40.0,39.88
+2010,horcosh01,Shawn Horcoff,EDM,C,forward,played in 2009,32.08,77.0,51.0,51.0,39.8
+2010,knublmi01,Mike Knuble,WAS,R,forward,played in 2009,38.25,69.0,59.0,59.0,39.69
+2010,abdelju01,Justin Abdelkader,DET,L,forward,played in 2009,23.67,50.0,35.0,35.0,39.58
+2010,kenneti01,Tim Kennedy,FLO,L,forward,played in 2009,24.5,78.0,50.0,50.0,39.2
+2010,kellych01,Chris Kelly,OTT,C,forward,played in 2009,29.92,81.0,38.0,38.0,39.13
+2010,hainsro01,Ron Hainsey,WPG,D,defence,played in 2009,29.58,80.0,39.0,39.0,39.07
+2010,eratma01,Martin Erat,NAS,L,forward,played in 2009,29.17,74.0,50.0,50.0,39.04
+2010,gonchse01,Sergei Gonchar,OTT,D,defence,played in 2009,36.5,62.0,49.0,49.0,38.96
+2010,coleer01,Erik Cole,CAR,L,forward,played in 2009,31.92,40.0,29.0,29.0,38.65
+2010,talboma01,Maxime Talbot,PIT,C,forward,played in 2009,26.67,45.0,30.0,30.0,38.58
+2010,girarda01,Dan Girardi,NYR,D,defence,played in 2009,26.5,82.0,53.0,53.0,38.55
+2010,myersty01,Tyler Myers,BUF,D,defence,played in 2009,20.67,82.0,32.0,32.0,38.47
+2010,miettan01,Antti Miettinen,MIN,R,forward,played in 2009,30.25,79.0,44.0,44.0,38.41
+2010,mooredo01,Dominic Moore,TBL,C,forward,played in 2009,30.17,69.0,43.0,43.0,38.37
+2010,schulni01,Nick Schultz,MIN,D,defence,played in 2009,28.17,80.0,43.0,43.0,38.35
+2010,kingdw01,Dwight King,LAK,L,forward,rookie,21.25,,,,38.26
+2010,jurcimi01,Milan Jurcina,NYI,D,defence,played in 2009,27.33,44.0,24.0,24.0,38.24
+2010,hannasc01,Scott Hannan,COL,D,defence,played in 2009,31.75,81.0,40.0,40.0,38.19
+2010,meyerfr01,Freddy Meyer,WPG,D,defence,played in 2009,29.75,64.0,40.0,40.0,38.04
+2010,malhoma01,Manny Malhotra,VAN,C,forward,played in 2009,30.42,71.0,41.0,41.0,37.98
+2010,timonki01,Kimmo Timonen,PHI,D,defence,played in 2009,35.58,82.0,50.0,50.0,37.88
+2010,brulegi01,Gilbert Brule,EDM,C,forward,played in 2009,23.75,65.0,38.0,38.0,37.6
+2010,handzmi01,Michal Handzus,LAK,C,forward,played in 2009,33.58,81.0,38.0,38.0,37.59
+2010,fedotru01,Ruslan Fedotenko,NYR,L,forward,played in 2009,31.75,80.0,50.0,50.0,37.57
+2010,koivusa01,Saku Koivu,ANA,C,forward,played in 2009,35.92,71.0,36.0,36.0,37.51
+2010,bernist01,Steve Bernier,FLO,R,forward,played in 2009,25.58,59.0,21.0,21.0,37.44
+2010,haleda01,David Hale,OTT,D,defence,played in 2009,29.33,39.0,25.0,25.0,37.36
+2010,umberrj01,R.J. Umberger,CBS,C,forward,played in 2009,28.42,82.0,40.0,40.0,37.05
+2010,pellero02,Rod Pelley,NJD,C,forward,played in 2009,26.08,63.0,40.0,40.0,36.97
+2010,seidede01,Dennis Seidenberg,BOS,D,defence,played in 2009,29.25,79.0,39.0,39.0,36.92
+2010,huskike01,Kent Huskins,SJS,D,defence,played in 2009,31.42,82.0,47.0,47.0,36.89
+2010,westgke01,Kevin Westgarth,LAK,R,forward,back after a gap,26.67,,,,36.68
+2010,oshietj01,T.J. Oshie,STL,C,forward,played in 2009,23.83,76.0,36.0,36.0,36.6
+2010,kassima01,Matt Kassian,MIN,L,forward,rookie,24.0,,,,36.52
+2010,zanongr01,Greg Zanon,MIN,D,defence,played in 2009,30.33,81.0,36.0,36.0,36.52
+2010,hechtjo01,Jochen Hecht,BUF,C,forward,played in 2009,33.33,79.0,35.0,35.0,36.49
+2010,kronwni01,Niklas Kronwall,DET,D,defence,played in 2009,29.75,48.0,32.0,32.0,36.39
+2010,stalbvi01,Viktor Stalberg,CHI,L,forward,played in 2009,24.75,40.0,30.0,30.0,36.37
+2010,webermi01,Mike Weber,BUF,D,defence,back after a gap,22.83,,,,36.22
+2010,burisad01,Adam Burish,DAL,C,forward,played in 2009,27.75,13.0,14.0,14.0,36.19
+2010,comrimi01,Mike Comrie,PIT,C,forward,played in 2009,30.08,43.0,30.0,30.0,36.14
+2010,mcquaad01,Adam McQuaid,BOS,D,defence,played in 2009,24.0,19.0,21.0,21.0,36.13
+2010,mottami01,Mike Mottau,NYI,D,defence,played in 2009,32.58,79.0,41.0,41.0,35.74
+2010,almonco01,Cody Almond,MIN,C,forward,played in 2009,21.25,7.0,9.0,9.0,35.68
+2010,rydermi01,Michael Ryder,BOS,R,forward,played in 2009,30.58,82.0,35.0,35.0,35.59
+2010,saleiru01,Ruslan Salei,DET,D,defence,played in 2009,35.92,14.0,10.0,10.0,35.44
+2010,kobasch01,Chuck Kobasew,MIN,R,forward,played in 2009,28.5,49.0,18.0,18.0,35.21
+2010,lydmato01,Toni Lydman,ANA,D,defence,played in 2009,33.08,67.0,30.0,30.0,34.88
+2010,okposky01,Kyle Okposo,NYI,R,forward,played in 2009,22.5,80.0,34.0,34.0,34.77
+2010,richabr02,Brad Richardson,LAK,R,forward,played in 2009,25.67,81.0,37.0,37.0,34.66
+2010,svatoma01,Marek Svatos,NAS,R,forward,played in 2009,28.33,54.0,35.0,35.0,34.57
+2010,ortmeje01,Jed Ortmeyer,MIN,R,forward,played in 2009,32.08,76.0,37.0,37.0,34.48
+2010,smithza01,Zack Smith,OTT,C,forward,played in 2009,22.5,15.0,14.0,14.0,34.45
+2010,engelde01,Deryk Engelland,PIT,D,defence,played in 2009,28.5,9.0,17.0,17.0,34.45
+2010,hejdaja01,Jan Hejda,CBS,D,defence,played in 2009,32.33,62.0,36.0,36.0,34.15
+2010,spezzja01,Jason Spezza,OTT,C,forward,played in 2009,27.33,60.0,20.0,20.0,34.12
+2010,peverri01,Rich Peverley,WPG,C,forward,played in 2009,28.25,82.0,36.0,36.0,34.12
+2010,weissst01,Stephen Weiss,FLO,C,forward,played in 2009,27.5,80.0,40.0,40.0,33.82
+2010,gagnesi01,Simon Gagne,TBL,L,forward,played in 2009,30.67,58.0,47.0,47.0,33.74
+2010,mcginja01,Jamie McGinn,SJS,L,forward,played in 2009,22.17,59.0,38.0,38.0,33.73
+2010,grossni01,Niklas Grossman,DAL,D,defence,played in 2009,25.75,71.0,32.0,32.0,33.69
+2010,jokinju01,Jussi Jokinen,CAR,L,forward,played in 2009,27.5,81.0,36.0,36.0,33.65
+2010,latengu01,Guillaume Latendresse,MIN,R,forward,played in 2009,23.42,78.0,16.0,16.0,33.47
+2010,michami01,Milan Michalek,OTT,R,forward,played in 2009,25.83,66.0,18.0,18.0,33.45
+2010,savarma01,Marc Savard,BOS,C,forward,played in 2009,33.25,41.0,14.0,14.0,33.34
+2010,morribr01,Brendan Morrison,CAL,C,forward,played in 2009,35.17,74.0,40.0,40.0,33.34
+2010,stajama01,Matt Stajan,CAL,C,forward,played in 2009,26.83,82.0,32.0,32.0,33.29
+2010,eliaspa01,Patrik Elias,NJD,L,forward,played in 2009,34.5,58.0,40.0,40.0,33.21
+2010,vermean01,Antoine Vermette,CBS,C,forward,played in 2009,28.25,82.0,32.0,32.0,33.11
+2010,whitery01,Ryan White,MTL,R,forward,played in 2009,22.58,16.0,16.0,16.0,33.03
+2010,arnotja01,Jason Arnott,NJD,C,forward,played in 2009,36.0,63.0,26.0,26.0,33.0
+2010,kopecto01,Tomas Kopecky,CHI,R,forward,played in 2009,28.67,74.0,28.0,28.0,32.74
+2010,plantal01,Alex Plante,EDM,D,defence,played in 2009,21.42,4.0,2.0,2.0,32.7
+2010,raymoma01,Mason Raymond,VAN,L,forward,played in 2009,25.08,82.0,48.0,48.0,32.48
+2010,havlama01,Martin Havlat,MIN,L,forward,played in 2009,29.5,73.0,34.0,34.0,32.37
+2010,niskama01,Matt Niskanen,DAL,D,defence,played in 2009,23.83,74.0,18.0,18.0,32.24
+2010,voracja01,Jakub Voracek,CBS,R,forward,played in 2009,21.17,81.0,26.0,26.0,32.24
+2010,schulje02,Jeff Schultz,WAS,D,defence,played in 2009,24.67,73.0,32.0,32.0,32.16
+2010,ferenan01,Andrew Ference,BOS,D,defence,played in 2009,31.58,51.0,16.0,16.0,32.02
+2010,gervabr01,Bruno Gervais,NYI,D,defence,played in 2009,26.0,71.0,31.0,31.0,31.96
+2010,beaucfr01,Francois Beauchemin,TOR,D,defence,played in 2009,30.33,82.0,33.0,33.0,31.93
+2010,stewaan01,Anthony Stewart,WPG,C,forward,back after a gap,25.75,,,,31.91
+2010,desbigu01,Guillaume Desbiens,VAN,D,defence,played in 2009,25.5,1.0,2.0,2.0,31.88
+2010,sobotvl01,Vladimir Sobotka,STL,C,forward,played in 2009,23.25,61.0,30.0,30.0,31.84
+2010,sullist01,Steve Sullivan,NAS,C,forward,played in 2009,36.25,82.0,35.0,35.0,31.83
+2010,hunwima01,Matt Hunwick,BOS,D,defence,played in 2009,25.42,76.0,32.0,32.0,31.76
+2010,bollada01,Dave Bolland,CHI,C,forward,played in 2009,24.33,39.0,28.0,28.0,31.67
+2010,legwada01,David Legwand,NAS,C,forward,played in 2009,30.17,82.0,24.0,24.0,31.6
+2010,oduyajo01,Johnny Oduya,WPG,D,defence,played in 2009,29.0,67.0,30.0,30.0,31.6
+2010,blakeja01,Jason Blake,ANA,C,forward,played in 2009,37.08,82.0,36.0,36.0,31.55
+2010,kostian01,Andrei Kostitsyn,MTL,L,forward,played in 2009,25.67,59.0,32.0,32.0,31.48
+2010,lebdabr01,Brett Lebda,TOR,D,defence,played in 2009,28.75,63.0,24.0,24.0,31.41
+2010,mccorco01,Cody McCormick,BUF,C,forward,back after a gap,27.5,,,,31.33
+2010,hanseja01,Jannik Hansen,VAN,L,forward,played in 2009,24.58,47.0,18.0,18.0,31.24
+2010,samsoje01,Jerome Samson,CAR,R,forward,played in 2009,23.08,7.0,10.0,10.0,31.12
+2010,grachev01,Evgeny Grachev,NYR,C,forward,rookie,20.67,,,,30.94
+2010,burnsbr01,Brent Burns,MIN,D,defence,played in 2009,25.58,47.0,32.0,32.0,30.92
+2010,delzomi01,Michael Del Zotto,NYR,D,defence,played in 2009,20.33,80.0,32.0,32.0,30.91
+2010,drapekr01,Kris Draper,DET,C,forward,played in 2009,39.42,81.0,28.0,28.0,30.88
+2010,jonesra01,Randy Jones,TBL,D,defence,played in 2009,29.25,48.0,28.0,28.0,30.82
+2010,leopojo01,Jordan Leopold,BUF,D,defence,played in 2009,30.17,81.0,28.0,28.0,30.78
+2010,marchto01,Todd Marchant,ANA,C,forward,played in 2009,37.17,78.0,32.0,32.0,30.68
+2010,liljaan01,Andreas Lilja,ANA,D,defence,played in 2009,35.25,20.0,4.0,4.0,30.66
+2010,zubruda01,Dainius Zubrus,NJD,R,forward,played in 2009,32.33,51.0,28.0,28.0,30.44
+2010,gagnesa01,Sam Gagner,EDM,C,forward,played in 2009,21.17,68.0,33.0,33.0,30.4
+2010,vanrija01,James Van Riemsdyk,PHI,L,forward,played in 2009,21.42,78.0,30.0,30.0,30.25
+2010,paveljo01,Joe Pavelski,SJS,C,forward,played in 2009,26.25,67.0,26.0,26.0,30.2
+2010,jonesry01,Ryan Jones,EDM,L,forward,played in 2009,26.33,49.0,26.0,26.0,30.19
+2010,reasoma01,Marty Reasoner,FLO,C,forward,played in 2009,33.67,80.0,24.0,24.0,30.13
+2010,enstrto01,Tobias Enstrom,WPG,D,defence,played in 2009,25.92,82.0,30.0,30.0,30.11
+2010,tangual01,Alex Tanguay,CAL,L,forward,played in 2009,30.92,80.0,32.0,32.0,30.11
+2010,drurych01,Chris Drury,NYR,C,forward,played in 2009,34.17,77.0,31.0,31.0,30.08
+2010,stuarbr01,Brad Stuart,DET,D,defence,played in 2009,30.92,82.0,22.0,22.0,30.07
+2010,mccleja01,Jay McClement,STL,C,forward,played in 2009,27.58,82.0,22.0,22.0,29.9
+2010,ribeimi01,Mike Ribeiro,DAL,C,forward,played in 2009,30.67,66.0,38.0,38.0,29.85
+2010,michazb01,Zbynek Michalek,PIT,D,defence,played in 2009,27.83,72.0,30.0,30.0,29.83
+2010,oleszro01,Rostislav Olesz,FLO,C,forward,played in 2009,25.0,78.0,28.0,28.0,29.83
+2010,stemple01,Lee Stempniak,PHO,R,forward,played in 2009,27.67,80.0,26.0,26.0,29.8
+2010,steenal01,Alex Steen,STL,C,forward,played in 2009,26.58,68.0,30.0,30.0,29.69
+2010,tallihe01,Henrik Tallinder,NJD,D,defence,played in 2009,31.75,82.0,32.0,32.0,29.52
+2010,marchbr03,Brad Marchand,BOS,C,forward,played in 2009,22.42,20.0,20.0,20.0,29.52
+2010,huselkr01,Kristian Huselius,CBS,L,forward,played in 2009,31.92,74.0,36.0,36.0,29.5
+2010,coleia01,Ian Cole,STL,D,defence,rookie,21.67,,,,29.43
+2010,kennety01,Tyler Kennedy,PIT,C,forward,played in 2009,24.25,64.0,31.0,31.0,29.37
+2010,pacioma01,Max Pacioretty,MTL,L,forward,played in 2009,21.92,52.0,20.0,20.0,29.35
+2010,garrija01,Jason Garrison,FLO,D,defence,played in 2009,25.92,39.0,23.0,23.0,29.34
+2010,connoti01,Tim Connolly,BUF,C,forward,played in 2009,29.42,73.0,28.0,28.0,29.32
+2010,salmean01,Anssi Salmela,NJD,D,defence,played in 2009,26.17,38.0,22.0,22.0,29.31
+2010,chriser01,Erik Christensen,NYR,C,forward,played in 2009,26.83,58.0,26.0,26.0,29.29
+2010,prospva01,Vaclav Prospal,NYR,C,forward,played in 2009,35.67,75.0,32.0,32.0,29.17
+2010,sopelbr01,Brent Sopel,WPG,D,defence,played in 2009,33.75,73.0,34.0,34.0,29.08
+2010,laichbr01,Brooks Laich,WAS,C,forward,played in 2009,27.33,78.0,34.0,34.0,29.06
+2010,drewida01,Davis Drewiske,LAK,D,defence,played in 2009,25.92,42.0,14.0,14.0,28.91
+2010,cullija01,Jassen Cullimore,CHI,D,defence,back after a gap,37.83,,,,28.78
+2010,tavarjo01,John Tavares,NYI,C,forward,played in 2009,20.08,82.0,22.0,22.0,28.74
+2010,oreskvi01,Victor Oreskovich,VAN,D,defence,played in 2009,24.17,50.0,26.0,26.0,28.73
+2010,cullema01,Matt Cullen,MIN,C,forward,played in 2009,33.92,81.0,34.0,34.0,28.73
+2010,potulry01,Ryan Potulny,CHI,C,forward,played in 2009,26.08,64.0,28.0,28.0,28.68
+2010,froloal01,Alexander Frolov,NYR,L,forward,played in 2009,28.33,81.0,26.0,26.0,28.61
+2010,franzjo01,Johan Franzen,DET,C,forward,played in 2009,30.83,27.0,22.0,22.0,28.58
+2010,anisiar01,Artem Anisimov,NYR,C,forward,played in 2009,22.42,82.0,32.0,32.0,28.48
+2010,steckda01,Dave Steckel,WAS,C,forward,played in 2009,28.58,79.0,19.0,19.0,28.43
+2010,fehrer01,Eric Fehr,WAS,R,forward,played in 2009,25.08,69.0,24.0,24.0,28.39
+2010,sloanty01,Tyler Sloan,WAS,D,defence,played in 2009,29.58,40.0,22.0,22.0,28.33
+2010,clarkbr01,Brett Clark,TBL,D,defence,played in 2009,33.83,64.0,28.0,28.0,28.3
+2010,clearda01,Daniel Cleary,DET,L,forward,played in 2009,31.83,64.0,29.0,29.0,28.29
+2010,vlasima01,Marc-Edouard Vlasic,SJS,D,defence,played in 2009,23.58,64.0,33.0,33.0,28.26
+2010,eatonma01,Mark Eaton,NYI,D,defence,played in 2009,33.42,79.0,26.0,26.0,28.23
+2010,sturmma01,Marco Sturm,LAK,L,forward,played in 2009,32.08,76.0,30.0,30.0,28.2
+2010,pahlssa01,Samuel Pahlsson,CBS,C,forward,played in 2009,32.83,79.0,32.0,32.0,28.19
+2010,kanepa01,Patrick Kane,CHI,R,forward,played in 2009,21.92,82.0,20.0,20.0,28.11
+2010,modinfr01,Fredrik Modin,WPG,L,forward,played in 2009,36.0,44.0,26.0,26.0,28.07
+2010,mikkebr01,Brendan Mikkelson,ANA,D,defence,played in 2009,23.33,28.0,14.0,14.0,28.06
+2010,zajactr01,Travis Zajac,NJD,C,forward,played in 2009,25.42,82.0,24.0,24.0,28.05
+2010,parenry01,Ryan Parent,VAN,D,defence,played in 2009,23.58,48.0,20.0,20.0,27.92
+2010,yipbr01,Brandon Yip,COL,R,forward,played in 2009,25.5,32.0,22.0,22.0,27.89
+2010,kulikdm01,Dmitry Kulikov,FLO,D,defence,played in 2009,20.0,68.0,32.0,32.0,27.89
+2010,festebr01,Brett Festerling,ANA,D,defence,played in 2009,24.58,42.0,15.0,15.0,27.81
+2010,marlepa01,Patrick Marleau,SJS,C,forward,played in 2009,31.08,82.0,22.0,22.0,27.81
+2010,sbisalu01,Luca Sbisa,ANA,D,defence,played in 2009,20.75,8.0,6.0,6.0,27.74
+2010,osullpa01,Patrick O'Sullivan,CAR,C,forward,played in 2009,25.67,73.0,32.0,32.0,27.72
+2010,markoan01,Andrei Markov,MTL,D,defence,played in 2009,31.83,45.0,32.0,32.0,27.71
+2010,parisza01,Zach Parise,NJD,C,forward,played in 2009,26.25,81.0,32.0,32.0,27.7
+2010,boldual01,Alexandre Bolduc,VAN,C,forward,played in 2009,25.33,15.0,13.0,13.0,27.69
+2010,griermi01,Mike Grier,BUF,R,forward,played in 2009,35.75,73.0,14.0,14.0,27.67
+2010,lashoma01,Matt Lashoff,TOR,D,defence,played in 2009,24.08,5.0,21.0,21.0,27.53
+2010,campoch01,Chris Campoli,OTT,D,defence,played in 2009,26.25,67.0,16.0,16.0,27.53
+2010,janikdo01,Doug Janik,DET,D,defence,played in 2009,30.58,13.0,18.0,18.0,27.5
+2010,macdoan01,Andrew MacDonald,NYI,D,defence,played in 2009,24.08,46.0,20.0,20.0,27.48
+2010,higgich01,Chris Higgins,FLO,C,forward,played in 2009,27.33,67.0,32.0,32.0,27.47
+2010,winchje01,Jesse Winchester,OTT,C,forward,played in 2009,27.0,52.0,22.0,22.0,27.47
+2010,langkda01,Daymond Langkow,CAL,C,forward,played in 2009,34.08,72.0,30.0,30.0,27.46
+2010,eavespa01,Patrick Eaves,DET,R,forward,played in 2009,26.42,65.0,26.0,26.0,27.37
+2010,recchma01,Mark Recchi,BOS,R,forward,played in 2009,42.67,81.0,34.0,34.0,27.33
+2010,hossama01,Marian Hossa,CHI,R,forward,played in 2009,31.75,57.0,18.0,18.0,27.28
+2010,zettehe01,Henrik Zetterberg,DET,L,forward,played in 2009,30.0,74.0,26.0,26.0,27.25
+2010,picaral01,Alexandre Picard,MTL,D,defence,played in 2009,25.25,54.0,26.0,26.0,27.24
+2010,poulima01,Marc-Antoine Pouliot,TBL,C,forward,played in 2009,25.42,35.0,21.0,21.0,27.13
+2010,belaner01,Eric Belanger,PHO,C,forward,played in 2009,32.83,77.0,32.0,32.0,27.08
+2010,cammami01,Michael Cammalleri,MTL,C,forward,played in 2009,28.33,65.0,16.0,16.0,26.99
+2010,kleinke01,Kevin Klein,NAS,D,defence,played in 2009,25.83,81.0,27.0,27.0,26.98
+2010,galiatj01,T.J. Galiardi,COL,L,forward,played in 2009,22.5,70.0,28.0,28.0,26.95
+2010,butlech01,Chris Butler,BUF,D,defence,played in 2009,24.0,59.0,22.0,22.0,26.91
+2010,hansoch01,Christian Hanson,TOR,R,forward,played in 2009,24.58,31.0,16.0,16.0,26.88
+2010,pruchpe01,Petr Prucha,PHO,C,forward,played in 2009,28.08,79.0,23.0,23.0,26.84
+2010,oreilry01,Ryan O'Reilly,COL,C,forward,played in 2009,19.67,81.0,18.0,18.0,26.76
+2010,conrocr01,Craig Conroy,CAL,C,forward,played in 2009,39.08,63.0,25.0,25.0,26.51
+2010,dumonjp01,J.P. Dumont,NAS,R,forward,played in 2009,32.5,74.0,20.0,20.0,26.5
+2010,filppva01,Valtteri Filppula,DET,C,forward,played in 2009,26.58,55.0,24.0,24.0,26.49
+2010,lupuljo01,Joffrey Lupul,ANA,C,forward,played in 2009,27.08,23.0,18.0,18.0,26.47
+2010,brodzky01,Kyle Brodziak,MIN,C,forward,played in 2009,26.42,82.0,22.0,22.0,26.46
+2010,parsesc01,Scott Parse,LAK,C,forward,played in 2009,26.08,59.0,22.0,22.0,26.44
+2010,winnida01,Daniel Winnik,COL,C,forward,played in 2009,25.58,74.0,12.0,12.0,26.41
+2010,petiori01,Richard Petiot,EDM,D,defence,back after a gap,28.17,,,,26.37
+2010,scudero01,Rob Scuderi,LAK,D,defence,played in 2009,31.83,73.0,21.0,21.0,26.28
+2010,visnolu01,Lubomir Visnovsky,ANA,D,defence,played in 2009,34.17,73.0,20.0,20.0,26.21
+2010,reesedy01,Dylan Reese,NYI,D,defence,played in 2009,26.17,19.0,14.0,14.0,26.19
+2010,carlema01,Matt Carle,PHI,D,defence,played in 2009,26.08,80.0,16.0,16.0,26.16
+2010,huntetr01,Trent Hunter,NYI,R,forward,played in 2009,30.25,61.0,18.0,18.0,26.1
+2010,skraska01,Karlis Skrastins,DAL,D,defence,played in 2009,36.25,79.0,24.0,24.0,26.04
+2010,boothda01,David Booth,FLO,L,forward,played in 2009,25.92,28.0,23.0,23.0,26.0
+2010,oystrna01,Nathan Oystrick,STL,D,defence,played in 2009,27.83,3.0,2.0,2.0,25.95
+2010,bergema02,Marc-Andre Bergeron,TBL,D,defence,played in 2009,30.0,60.0,16.0,16.0,25.92
+2010,krejcda01,David Krejci,BOS,C,forward,played in 2009,24.5,79.0,26.0,26.0,25.92
+2010,craigry01,Ryan Craig,PIT,C,forward,played in 2009,28.75,3.0,5.0,5.0,25.9
+2010,stillco01,Cory Stillman,FLO,L,forward,played in 2009,36.83,58.0,22.0,22.0,25.9
+2010,hjalmni01,Niklas Hjalmarsson,CHI,D,defence,played in 2009,23.33,77.0,20.0,20.0,25.88
+2010,kubafi01,Filip Kuba,OTT,D,defence,played in 2009,33.83,53.0,28.0,28.0,25.87
+2010,littlbr01,Bryan Little,WPG,C,forward,played in 2009,22.92,79.0,20.0,20.0,25.86
+2010,boyesbr01,Brad Boyes,STL,C,forward,played in 2009,28.5,82.0,26.0,26.0,25.83
+2010,dupuipa01,Pascal Dupuis,PIT,L,forward,played in 2009,31.5,81.0,16.0,16.0,25.73
+2010,bickebr01,Bryan Bickell,CHI,L,forward,played in 2009,24.58,16.0,5.0,5.0,25.73
+2010,berglpa01,Patrik Berglund,STL,C,forward,played in 2009,22.33,71.0,16.0,16.0,25.62
+2010,weavemi01,Mike Weaver,FLO,D,defence,played in 2009,32.42,77.0,29.0,29.0,25.52
+2010,russekr01,Kris Russell,CBS,D,defence,played in 2009,23.42,70.0,32.0,32.0,25.52
+2010,kopitan01,Anze Kopitar,LAK,C,forward,played in 2009,23.17,82.0,16.0,16.0,25.5
+2010,alfreda01,Daniel Alfredsson,OTT,R,forward,played in 2009,37.83,70.0,22.0,22.0,25.49
+2010,coglian01,Andrew Cogliano,EDM,C,forward,played in 2009,23.33,82.0,31.0,31.0,25.46
+2010,goligal01,Alex Goligoski,PIT,D,defence,played in 2009,25.25,69.0,22.0,22.0,25.41
+2010,sedinda01,Daniel Sedin,VAN,L,forward,played in 2009,30.08,63.0,28.0,28.0,25.37
+2010,tangrer01,Eric Tangradi,PIT,L,forward,played in 2009,21.67,1.0,0.0,0.0,25.24
+2010,mcdonan01,Andy McDonald,STL,C,forward,played in 2009,33.17,79.0,18.0,18.0,25.23
+2010,dvorara01,Radek Dvorak,FLO,R,forward,played in 2009,33.58,76.0,20.0,20.0,25.22
+2010,larosch01,Chad LaRose,CAR,R,forward,played in 2009,28.58,56.0,24.0,24.0,25.22
+2010,mancama01,Mark Mancari,BUF,R,forward,played in 2009,25.25,6.0,4.0,4.0,25.21
+2010,giroucl01,Claude Giroux,PHI,R,forward,played in 2009,22.75,82.0,23.0,23.0,25.13
+2010,bergepa01,Patrice Bergeron,BOS,C,forward,played in 2009,25.25,73.0,28.0,28.0,25.1
+2010,whiteto02,Todd White,NYR,C,forward,played in 2009,35.42,65.0,24.0,24.0,25.09
+2010,weighdo01,Doug Weight,NYI,C,forward,played in 2009,39.75,36.0,8.0,8.0,25.06
+2010,newbukr01,Kris Newbury,NYR,C,forward,played in 2009,28.67,4.0,4.0,4.0,25.03
+2010,gilroma01,Matt Gilroy,NYR,D,defence,played in 2009,26.25,69.0,23.0,23.0,24.89
+2010,wathifr01,Francis Wathier,DAL,L,forward,played in 2009,25.83,5.0,5.0,5.0,24.82
+2010,demerja02,Jason Demers,SJS,D,defence,played in 2009,22.33,51.0,21.0,21.0,24.75
+2010,welchno01,Noah Welch,WPG,D,defence,back after a gap,28.17,,,,24.73
+2010,lilesjo01,John-Michael Liles,COL,D,defence,played in 2009,29.92,59.0,30.0,30.0,24.69
+2010,mitchto01,Torrey Mitchell,SJS,C,forward,played in 2009,25.75,56.0,27.0,27.0,24.67
+2010,dagosma01,Matt D'Agostini,STL,R,forward,played in 2009,24.0,47.0,28.0,28.0,24.65
+2010,karlser01,Erik Karlsson,OTT,D,defence,played in 2009,20.42,60.0,24.0,24.0,24.57
+2010,eckfoty01,Tyler Eckford,NJD,D,defence,played in 2009,25.08,3.0,4.0,4.0,24.52
+2010,woywije01,Jeff Woywitka,DAL,D,defence,played in 2009,27.08,36.0,11.0,11.0,24.44
+2010,jessihu01,Hugh Jessiman,FLO,R,forward,rookie,26.58,,,,24.4
+2010,bartuos01,Oskars Bartulis,PHI,D,defence,played in 2009,23.75,53.0,28.0,28.0,24.37
+2010,erikslo01,Loui Eriksson,DAL,L,forward,played in 2009,25.25,82.0,26.0,26.0,24.26
+2010,syvreda01,Danny Syvret,ANA,D,defence,played in 2009,25.33,21.0,12.0,12.0,24.25
+2010,selante01,Teemu Selanne,ANA,R,forward,played in 2009,40.25,54.0,16.0,16.0,24.19
+2010,bagnadr01,Drew Bagnall,MIN,D,defence,rookie,27.0,,,,24.12
+2010,joensje01,Jesse Joensuu,NYI,R,forward,played in 2009,23.0,11.0,4.0,4.0,24.12
+2010,modanmi01,Mike Modano,DET,C,forward,played in 2009,40.33,59.0,22.0,22.0,24.11
+2010,stracty01,Tyson Strachan,STL,R,forward,played in 2009,26.0,8.0,4.0,4.0,23.99
+2010,rolstbr01,Brian Rolston,NJD,C,forward,played in 2009,37.67,80.0,22.0,22.0,23.96
+2010,giontbr01,Brian Gionta,MTL,R,forward,played in 2009,31.75,61.0,26.0,26.0,23.96
+2010,kostise01,Sergei Kostitsyn,NAS,L,forward,played in 2009,23.58,47.0,8.0,8.0,23.89
+2010,joslide01,Derek Joslin,SJS,D,defence,played in 2009,23.58,24.0,12.0,12.0,23.88
+2010,leebr01,Brian Lee,OTT,D,defence,played in 2009,23.58,23.0,12.0,12.0,23.85
+2010,bailejo01,Josh Bailey,NYI,C,forward,played in 2009,21.0,73.0,18.0,18.0,23.69
+2010,sjostfr01,Fredrik Sjostrom,TOR,R,forward,played in 2009,27.42,65.0,12.0,12.0,23.68
+2010,fransco01,Cody Franson,NAS,D,defence,played in 2009,23.17,61.0,16.0,16.0,23.61
+2010,mitchjo02,John Mitchell,TOR,C,forward,played in 2009,25.75,60.0,31.0,31.0,23.61
+2010,wolskwo01,Wojtek Wolski,PHO,L,forward,played in 2009,24.67,80.0,27.0,27.0,23.52
+2010,duchema01,Matt Duchene,COL,C,forward,played in 2009,19.75,81.0,16.0,16.0,23.37
+2010,zeilejo01,John Zeiler,LAK,R,forward,back after a gap,27.92,,,,23.35
+2010,carlsjo01,John Carlson,WAS,D,defence,played in 2009,20.75,22.0,8.0,8.0,23.31
+2010,pominja01,Jason Pominville,BUF,R,forward,played in 2009,27.92,82.0,22.0,22.0,23.28
+2010,cumisky01,Kyle Cumiskey,COL,D,defence,played in 2009,23.83,61.0,20.0,20.0,23.18
+2010,bassco01,Cody Bass,OTT,C,forward,back after a gap,23.75,,,,23.12
+2010,grabomi01,Mikhail Grabovski,TOR,C,forward,played in 2009,26.75,59.0,10.0,10.0,23.1
+2010,palmini01,Nick Palmieri,NJD,R,forward,played in 2009,21.25,6.0,0.0,0.0,22.97
+2010,salosa01,Sami Salo,VAN,D,defence,played in 2009,36.08,68.0,18.0,18.0,22.91
+2010,subbapk01,P.K. Subban,MTL,D,defence,played in 2009,21.42,2.0,2.0,2.0,22.76
+2010,whitnra01,Ray Whitney,PHO,L,forward,played in 2009,38.42,80.0,26.0,26.0,22.75
+2010,urbomal01,Alexander Urbom,NJD,D,defence,rookie,19.83,,,,22.74
+2010,hagmani01,Niklas Hagman,CAL,L,forward,played in 2009,30.83,82.0,25.0,25.0,22.62
+2010,greenan01,Andy Greene,NJD,D,defence,played in 2009,28.0,78.0,14.0,14.0,22.62
+2010,reginpe01,Peter Regin,OTT,C,forward,played in 2009,24.5,75.0,20.0,20.0,22.51
+2010,cormipa01,Patrice Cormier,WPG,C,forward,rookie,20.33,,,,22.48
+2010,rafalbr01,Brian Rafalski,DET,D,defence,played in 2009,37.08,78.0,26.0,26.0,22.37
+2010,dowelja01,Jacob Dowell,CHI,C,forward,played in 2009,25.58,3.0,5.0,5.0,22.33
+2010,collise01,Sean Collins,WAS,D,defence,back after a gap,27.0,,,,22.31
+2010,kesseph01,Phil Kessel,TOR,C,forward,played in 2009,23.0,70.0,21.0,21.0,22.25
+2010,greenjo01,Josh Green,ANA,L,forward,back after a gap,32.92,,,,22.14
+2010,setogde01,Devin Setoguchi,SJS,R,forward,played in 2009,23.75,70.0,19.0,19.0,22.1
+2010,shannry01,Ryan Shannon,OTT,R,forward,played in 2009,27.58,66.0,20.0,20.0,21.97
+2010,martira01,Radek Martinek,NYI,D,defence,played in 2009,34.17,16.0,12.0,12.0,21.91
+2010,rissmpa01,Pat Rissmiller,WPG,C,forward,back after a gap,32.0,,,,21.83
+2010,wilsoco01,Colin Wilson,NAS,C,forward,played in 2009,21.0,35.0,7.0,7.0,21.79
+2010,martial01,Alec Martinez,LAK,D,defence,played in 2009,23.25,4.0,2.0,2.0,21.7
+2010,vrbatra01,Radim Vrbata,PHO,R,forward,played in 2009,29.33,82.0,24.0,24.0,21.59
+2010,carsobr01,Brett Carson,CAR,D,defence,played in 2009,24.92,54.0,12.0,12.0,21.54
+2010,forsbpe01,Peter Forsberg,COL,C,forward,back after a gap,37.25,,,,21.52
+2010,lidstni01,Nicklas Lidstrom,DET,D,defence,played in 2009,40.5,82.0,24.0,24.0,21.46
+2010,sextoda01,Dan Sexton,ANA,R,forward,played in 2009,23.5,41.0,16.0,16.0,21.38
+2010,helmda01,Darren Helm,DET,C,forward,played in 2009,23.75,75.0,18.0,18.0,21.34
+2010,datsypa01,Pavel Datsyuk,DET,C,forward,played in 2009,32.25,80.0,18.0,18.0,21.22
+2010,mossda01,David Moss,CAL,L,forward,played in 2009,28.83,64.0,20.0,20.0,21.21
+2010,pisanfe01,Fernando Pisani,CHI,R,forward,played in 2009,33.83,40.0,10.0,10.0,21.2
+2010,kaberto01,Tomas Kaberle,TOR,D,defence,played in 2009,32.58,82.0,24.0,24.0,20.93
+2010,lukowbr01,Brad Lukowich,DAL,D,defence,played in 2009,34.17,13.0,4.0,4.0,20.93
+2010,tambeje01,Jeff Tambellini,VAN,L,forward,played in 2009,26.5,36.0,14.0,14.0,20.92
+2010,korpila01,Lauri Korpikoski,PHO,L,forward,played in 2009,24.25,71.0,16.0,16.0,20.82
+2010,wardjo02,Joel Ward,NAS,R,forward,played in 2009,29.83,71.0,18.0,18.0,20.8
+2010,fleisto01,Tomas Fleischmann,WAS,L,forward,played in 2009,26.42,69.0,28.0,28.0,20.79
+2010,pietral01,Alex Pietrangelo,STL,D,defence,played in 2009,20.75,9.0,6.0,6.0,20.75
+2010,colbojo01,Joe Colborne,TOR,C,forward,rookie,20.75,,,,20.73
+2010,gilbeto01,Tom Gilbert,EDM,D,defence,played in 2009,27.75,82.0,16.0,16.0,20.7
+2010,reinpst01,Steve Reinprecht,FLO,C,forward,played in 2009,34.42,82.0,18.0,18.0,20.59
+2010,wrighja02,James Wright,TBL,C,forward,played in 2009,20.58,48.0,18.0,18.0,20.37
+2010,laakste01,Teemu Laakso,NAS,D,defence,played in 2009,23.17,7.0,2.0,2.0,20.33
+2010,tlustji01,Jiri Tlusty,CAR,C,forward,played in 2009,22.58,20.0,6.0,6.0,20.2
+2010,falkju01,Justin Falk,MIN,D,defence,played in 2009,22.0,3.0,0.0,0.0,20.05
+2010,bellesh01,Shawn Belle,EDM,D,defence,played in 2009,25.75,2.0,0.0,0.0,20.03
+2010,crabbjo01,Joey Crabb,TOR,R,forward,back after a gap,27.5,,,,19.99
+2010,bettsbl01,Blair Betts,PHI,C,forward,played in 2009,30.67,63.0,14.0,14.0,19.94
+2010,muzzija01,Jake Muzzin,LAK,D,defence,rookie,21.67,,,,19.9
+2010,kulemni01,Nikolai Kulemin,TOR,L,forward,played in 2009,24.25,78.0,16.0,16.0,19.84
+2010,nikitni01,Nikita Nikitin,STL,D,defence,rookie,24.33,,,,19.84
+2010,lundimi01,Mike Lundin,TBL,D,defence,played in 2009,26.08,49.0,18.0,18.0,19.79
+2010,dawesni01,Nigel Dawes,WPG,L,forward,played in 2009,25.67,66.0,18.0,18.0,19.78
+2010,faynema01,Mark Fayne,NJD,D,defence,rookie,23.42,,,,19.7
+2010,campbbr02,Brian Campbell,CHI,D,defence,played in 2009,31.42,68.0,18.0,18.0,19.63
+2010,crackad01,Adam Cracknell,STL,R,forward,rookie,25.25,,,,19.63
+2010,hendrjo02,Jordan Hendry,CHI,D,defence,played in 2009,26.67,43.0,10.0,10.0,19.59
+2010,caputlu01,Luca Caputi,TOR,L,forward,played in 2009,22.0,23.0,12.0,12.0,19.54
+2010,perrajo01,Joel Perrault,VAN,C,forward,played in 2009,27.5,2.0,0.0,0.0,19.53
+2010,ellerla01,Lars Eller,MTL,C,forward,played in 2009,21.42,7.0,4.0,4.0,19.5
+2010,samsose01,Sergei Samsonov,CAR,L,forward,played in 2009,32.0,72.0,32.0,32.0,19.33
+2010,muellma01,Marcel Mueller,TOR,C,forward,rookie,22.25,,,,19.28
+2010,volpaaa01,Aaron Volpatti,VAN,R,forward,rookie,25.42,,,,19.28
+2010,mcdonry01,Ryan McDonagh,NYR,D,defence,rookie,21.33,,,,19.25
+2010,corvojo01,Joe Corvo,CAR,D,defence,played in 2009,33.33,52.0,12.0,12.0,19.22
+2010,johnsry01,Ryan Johnson,CHI,C,forward,played in 2009,34.33,58.0,12.0,12.0,19.08
+2010,rodnebr01,Bryan Rodney,CAR,D,defence,played in 2009,26.5,22.0,8.0,8.0,19.0
+2010,coutulo01,Logan Couture,SJS,C,forward,played in 2009,21.58,25.0,6.0,6.0,18.99
+2010,faheybr01,Brian Fahey,WAS,D,defence,rookie,29.58,,,,18.93
+2010,beaglja01,Jay Beagle,WAS,C,forward,played in 2009,25.0,7.0,2.0,2.0,18.92
+2010,gocma01,Marcel Goc,NAS,C,forward,played in 2009,27.17,73.0,14.0,14.0,18.9
+2010,boyddu01,Dustin Boyd,MTL,C,forward,played in 2009,24.25,78.0,19.0,19.0,18.88
+2010,jonesbl01,Blair Jones,TBL,C,forward,played in 2009,24.08,14.0,10.0,10.0,18.82
+2010,clitsgr01,Grant Clitsome,CBS,D,defence,played in 2009,25.5,11.0,6.0,6.0,18.77
+2010,brunean01,Andrew Brunette,MIN,L,forward,played in 2009,37.17,82.0,12.0,12.0,18.72
+2010,boumala01,Lance Bouma,CAL,C,forward,rookie,20.58,,,,18.7
+2010,alzneka01,Karl Alzner,WAS,D,defence,played in 2009,22.08,21.0,8.0,8.0,18.7
+2010,gragnma01,Marc-Andre Gragnani,BUF,L,forward,back after a gap,23.58,,,,18.43
+2010,thurean01,Andreas Thuresson,NAS,R,forward,played in 2009,22.92,22.0,4.0,4.0,18.39
+2010,willija01,Jason Williams,DAL,C,forward,played in 2009,30.17,44.0,8.0,8.0,18.33
+2010,willsbr01,Brian Willsie,WAS,R,forward,played in 2009,32.58,4.0,0.0,0.0,18.31
+2010,pyattto01,Tom Pyatt,MTL,C,forward,played in 2009,23.67,40.0,10.0,10.0,18.29
+2010,backlmi01,Mikael Backlund,CAL,C,forward,played in 2009,21.58,23.0,6.0,6.0,18.22
+2010,mayorma01,Maxim Mayorov,CBS,L,forward,played in 2009,21.58,4.0,0.0,0.0,18.11
+2010,harrope01,Peter Harrold,LAK,D,defence,played in 2009,27.33,39.0,8.0,8.0,18.08
+2010,niedeni01,Nino Niederreiter,NYI,R,forward,rookie,18.08,,,,18.07
+2010,milledr01,Drew Miller,DET,L,forward,played in 2009,26.67,80.0,12.0,12.0,18.05
+2010,ferribe01,Benn Ferriero,SJS,C,forward,played in 2009,23.5,24.0,8.0,8.0,18.03
+2010,bowmadr01,Drayson Bowman,CAR,C,forward,played in 2009,21.58,9.0,4.0,4.0,17.95
+2010,moulsma01,Matt Moulson,NYI,L,forward,played in 2009,26.92,82.0,16.0,16.0,17.78
+2010,darchma01,Mathieu Darche,MTL,L,forward,played in 2009,33.92,29.0,4.0,4.0,17.77
+2010,stlouma01,Martin St. Louis,TBL,R,forward,played in 2009,35.33,82.0,12.0,12.0,17.75
+2010,wandeto01,Tom Wandell,DAL,C,forward,played in 2009,23.75,50.0,14.0,14.0,17.73
+2010,schleda01,Dave Schlemko,PHO,D,defence,played in 2009,23.42,17.0,8.0,8.0,17.69
+2010,weberya01,Yannick Weber,MTL,D,defence,played in 2009,22.08,5.0,4.0,4.0,17.65
+2010,kuldaar01,Arturs Kulda,WPG,D,defence,played in 2009,22.25,4.0,2.0,2.0,17.56
+2010,parrima01,Mark Parrish,BUF,R,forward,played in 2009,33.67,16.0,4.0,4.0,17.48
+2010,chornta01,Taylor Chorney,EDM,D,defence,played in 2009,23.5,42.0,12.0,12.0,17.48
+2010,santomi01,Mike Santorelli,FLO,C,forward,played in 2009,24.83,25.0,8.0,8.0,17.43
+2010,sterlbr01,Brett Sterling,PIT,L,forward,back after a gap,26.5,,,,17.39
+2010,vasyual01,Alexander Vasyunov,NJD,L,forward,rookie,22.5,,,,17.38
+2010,richabr01,Brad Richards,DAL,C,forward,played in 2009,30.42,80.0,14.0,14.0,17.37
+2010,greenco01,Colin Greening,OTT,C,forward,rookie,24.58,,,,17.31
+2010,suttebr04,Brett Sutter,CAL,C,forward,played in 2009,23.33,10.0,5.0,5.0,17.31
+2010,zharkvl01,Vladimir Zharkov,NJD,R,forward,played in 2009,22.75,40.0,8.0,8.0,17.24
+2010,gordobo01,Boyd Gordon,WAS,R,forward,played in 2009,27.0,36.0,12.0,12.0,17.19
+2010,ellisma02,Matt Ellis,BUF,L,forward,played in 2009,29.17,72.0,12.0,12.0,17.14
+2010,gunnaca01,Carl Gunnarsson,TOR,D,defence,played in 2009,23.92,43.0,10.0,10.0,17.04
+2010,sweatle01,Lee Sweatt,VAN,D,defence,rookie,25.17,,,,16.96
+2010,dellast01,Stefan Della Rovere,STL,L,forward,rookie,20.67,,,,16.86
+2010,weiseda01,Dale Weise,NYR,R,forward,rookie,22.17,,,,16.79
+2010,matthsh01,Shawn Matthias,FLO,C,forward,played in 2009,22.67,55.0,10.0,10.0,16.79
+2010,smithbe01,Ben Smith,CHI,R,forward,rookie,22.25,,,,16.78
+2010,repikmi01,Michal Repik,FLO,R,forward,played in 2009,21.83,19.0,6.0,6.0,16.76
+2010,zubaran01,Andrei Zubarev,WPG,D,defence,rookie,23.58,,,,16.72
+2010,fowleca01,Cam Fowler,ANA,D,defence,rookie,18.83,,,,16.72
+2010,paillda01,Daniel Paille,BOS,L,forward,played in 2009,26.5,76.0,12.0,12.0,16.68
+2010,sauveya01,Yann Sauve,VAN,D,defence,rookie,20.67,,,,16.67
+2010,magnaol01,Olivier Magnan,NJD,D,defence,rookie,24.42,,,,16.65
+2010,grabnmi01,Michael Grabner,NYI,R,forward,played in 2009,23.0,20.0,8.0,8.0,16.61
+2010,schenbr01,Brayden Schenn,LAK,C,forward,played in 2009,19.17,1.0,0.0,0.0,16.53
+2010,hemskal01,Ales Hemsky,EDM,R,forward,played in 2009,27.17,22.0,8.0,8.0,16.51
+2010,mcbaija02,Jamie McBain,CAR,D,defence,played in 2009,22.67,14.0,0.0,0.0,16.5
+2010,hamontr01,Travis Hamonic,NYI,D,defence,rookie,20.17,,,,16.48
+2010,hejdumi01,Milan Hejduk,COL,R,forward,played in 2009,34.67,56.0,10.0,10.0,16.41
+2010,babchan01,Anton Babchuk,CAR,D,defence,back after a gap,26.42,,,,16.36
+2010,molleos01,Oscar Moller,LAK,C,forward,played in 2009,21.75,34.0,4.0,4.0,16.33
+2010,spalini01,Nick Spaling,NAS,C,forward,played in 2009,22.08,28.0,0.0,0.0,16.33
+2010,sekeran01,Andrej Sekera,BUF,D,defence,played in 2009,24.33,49.0,6.0,6.0,16.32
+2010,giroual01,Alexandre Giroux,EDM,C,forward,played in 2009,29.33,9.0,4.0,4.0,16.31
+2010,callajo02,Joe Callahan,FLO,D,defence,played in 2009,27.83,1.0,0.0,0.0,16.28
+2010,ebbetan01,Andrew Ebbett,PHO,C,forward,played in 2009,27.75,61.0,8.0,8.0,16.21
+2010,hallta02,Taylor Hall,EDM,L,forward,rookie,18.92,,,,16.21
+2010,gerbena01,Nathan Gerbe,BUF,C,forward,played in 2009,23.25,10.0,4.0,4.0,16.02
+2010,cliffky01,Kyle Clifford,LAK,L,forward,rookie,19.75,,,,16.02
+2010,andercr01,Craig Anderson,COL,G,goalie,played in 2009,29.42,71.0,16.0,16.0,16.0
+2010,duponbr01,Brodie Dupont,NYR,C,forward,rookie,23.67,,,,15.96
+2010,jonesda01,David Jones,COL,R,forward,played in 2009,26.17,23.0,2.0,2.0,15.94
+2010,henriad01,Adam Henrique,NJD,C,forward,rookie,20.67,,,,15.9
+2010,stoary01,Ryan Stoa,COL,C,forward,played in 2009,23.5,12.0,0.0,0.0,15.9
+2010,mcraeph01,Philip McRae,STL,C,forward,rookie,20.58,,,,15.87
+2010,harjujo01,Johan Harju,TBL,L,forward,rookie,24.42,,,,15.77
+2010,maxwebe01,Ben Maxwell,WPG,C,forward,played in 2009,22.58,13.0,6.0,6.0,15.64
+2010,wickro01,Roman Wick,OTT,R,forward,rookie,24.83,,,,15.6
+2010,schrero01,Rob Schremp,NYI,C,forward,played in 2009,24.25,44.0,8.0,8.0,15.59
+2010,perrema01,Mathieu Perreault,WAS,C,forward,played in 2009,22.75,21.0,6.0,6.0,15.5
+2010,sauermi01,Michael Sauer,NYR,D,defence,back after a gap,23.17,,,,15.47
+2010,hallad01,Adam Hall,TBL,R,forward,back after a gap,30.17,,,,15.47
+2010,bergfni01,Nicklas Bergfors,WPG,R,forward,played in 2009,23.58,81.0,10.0,10.0,15.42
+2010,anderjo02,Jonas Andersson,VAN,R,forward,back after a gap,29.67,,,,15.4
+2010,klingca01,Carl Klingberg,WPG,L,forward,rookie,19.75,,,,15.36
+2010,boychza01,Zach Boychuk,CAR,C,forward,played in 2009,21.0,31.0,2.0,2.0,15.34
+2010,gauncca01,Cameron Gaunce,COL,D,defence,rookie,20.58,,,,15.34
+2010,wishaty01,Ty Wishart,NYI,D,defence,back after a gap,22.42,,,,15.28
+2010,guenina01,Nate Guenin,CBS,D,defence,played in 2009,27.83,2.0,0.0,0.0,15.28
+2010,peterwa01,Warren Peters,MIN,L,forward,played in 2009,28.25,11.0,2.0,2.0,15.26
+2010,maddejo01,John Madden,MIN,C,forward,played in 2009,37.42,79.0,12.0,12.0,15.24
+2010,vitaljo01,Joe Vitale,PIT,C,forward,rookie,25.17,,,,15.17
+2010,dupuiph01,Philippe Dupuis,COL,C,forward,played in 2009,25.5,4.0,2.0,2.0,15.16
+2010,caronjo01,Jordan Caron,BOS,R,forward,rookie,19.92,,,,15.05
+2010,adamlu01,Luke Adam,BUF,L,forward,rookie,20.33,,,,15.05
+2010,murraan02,Andrew Murray,CBS,C,forward,played in 2009,28.92,46.0,6.0,6.0,14.96
+2010,filatni01,Nikita Filatov,CBS,L,forward,played in 2009,20.42,13.0,8.0,8.0,14.91
+2010,campama01,Matt Campanale,NYI,D,defence,rookie,22.67,,,,14.91
+2010,jeffrdu01,Dustin Jeffrey,PIT,C,forward,played in 2009,22.67,1.0,0.0,0.0,14.9
+2010,paajama01,Magnus Paajarvi,EDM,L,forward,rookie,19.5,,,,14.87
+2010,wallati01,Tim Wallace,PIT,R,forward,played in 2009,26.17,1.0,0.0,0.0,14.78
+2010,stuarco01,Colin Stuart,BUF,L,forward,back after a gap,28.25,,,,14.77
+2010,bozakty01,Tyler Bozak,TOR,C,forward,played in 2009,24.58,37.0,6.0,6.0,14.77
+2010,ennisty01,Tyler Ennis,BUF,C,forward,played in 2009,21.0,10.0,6.0,6.0,14.76
+2010,drazeni01,Nicholas Drazenovic,STL,C,forward,rookie,23.75,,,,14.75
+2010,boedkmi01,Mikkel Boedker,PHO,L,forward,played in 2009,20.83,14.0,0.0,0.0,14.72
+2010,omarrry01,Ryan O'Marra,EDM,C,forward,played in 2009,23.33,3.0,0.0,0.0,14.68
+2010,leinovi01,Ville Leino,PHI,L,forward,played in 2009,27.0,55.0,10.0,10.0,14.66
+2010,ellerke01,Keaton Ellerby,FLO,D,defence,played in 2009,21.92,22.0,2.0,2.0,14.65
+2010,palmiky01,Kyle Palmieri,ANA,C,forward,rookie,19.67,,,,14.58
+2010,suttebr03,Brandon Sutter,CAR,C,forward,played in 2009,21.67,72.0,2.0,2.0,14.57
+2010,braunju01,Justin Braun,SJS,D,defence,rookie,23.67,,,,14.53
+2010,nemisgr01,Greg Nemisz,CAL,C,forward,rookie,20.33,,,,14.52
+2010,dadonev01,Evgeny Dadonov,FLO,R,forward,played in 2009,21.58,4.0,0.0,0.0,14.47
+2010,boyceda01,Darryl Boyce,TOR,C,forward,back after a gap,26.25,,,,14.45
+2010,scevico01,Colton Sceviour,DAL,C,forward,rookie,21.5,,,,14.42
+2010,kindlja01,Jakub Kindl,DET,D,defence,played in 2009,23.67,3.0,0.0,0.0,14.42
+2010,nashbr01,Brendon Nash,MTL,D,defence,rookie,23.58,,,,14.41
+2010,wellwky01,Kyle Wellwood,SJS,C,forward,played in 2009,27.42,75.0,12.0,12.0,14.41
+2010,noreama01,Maxim Noreau,MIN,D,defence,played in 2009,23.42,1.0,0.0,0.0,14.36
+2010,aulieke01,Keith Aulie,TOR,D,defence,rookie,21.33,,,,14.35
+2010,katicma01,Mark Katic,NYI,D,defence,rookie,21.42,,,,14.33
+2010,klinkro01,Rob Klinkhammer,CHI,L,forward,rookie,24.17,,,,14.33
+2010,kampfst01,Steven Kampfer,BOS,D,defence,rookie,22.08,,,,14.21
+2010,schaepe01,Peter Schaefer,VAN,L,forward,back after a gap,33.25,,,,14.18
+2010,loktian01,Andrei Loktionov,LAK,C,forward,played in 2009,20.42,1.0,0.0,0.0,14.14
+2010,hutchan01,Andrew Hutchinson,PIT,D,defence,back after a gap,30.58,,,,14.14
+2010,earlro01,Robbie Earl,MIN,L,forward,played in 2009,25.33,32.0,6.0,6.0,14.08
+2010,vincoto01,Tomas Vincour,DAL,C,forward,rookie,19.92,,,,14.06
+2010,frattma01,Matt Frattin,TOR,R,forward,rookie,22.58,,,,14.0
+2010,smithmi02,Mike Smith,TBL,G,goalie,played in 2009,28.58,42.0,14.0,14.0,14.0
+2010,rolosdw01,Dwayne Roloson,NYI,G,goalie,played in 2009,41.0,50.0,14.0,14.0,14.0
+2010,larseph01,Philip Larsen,DAL,D,defence,played in 2009,20.83,2.0,0.0,0.0,14.0
+2010,oreilca01,Cal O'Reilly,NAS,C,forward,played in 2009,24.08,31.0,4.0,4.0,13.99
+2010,mackede01,Derek MacKenzie,CBS,C,forward,played in 2009,29.33,18.0,0.0,0.0,13.97
+2010,taffeje01,Jeff Taffe,CHI,C,forward,played in 2009,29.67,21.0,4.0,4.0,13.97
+2010,mooremi01,Mike Moore,SJS,D,defence,rookie,25.83,,,,13.96
+2010,holzeko01,Korbinian Holzer,TOR,D,defence,rookie,22.67,,,,13.94
+2010,zigommi01,Mike Zigomanis,TOR,C,forward,back after a gap,29.75,,,,13.92
+2010,johnsni01,Nick Johnson,PIT,R,forward,played in 2009,24.83,6.0,2.0,2.0,13.89
+2010,maclebr02,Brett MacLean,PHO,L,forward,rookie,21.83,,,,13.83
+2010,johanma03,Marcus Johansson,WAS,C,forward,rookie,20.0,,,,13.8
+2010,machasp01,Spencer Machacek,WPG,R,forward,back after a gap,22.0,,,,13.78
+2010,vernami01,Michael Vernace,TBL,D,defence,back after a gap,24.42,,,,13.76
+2010,shirose01,Sergei Shirokov,VAN,L,forward,played in 2009,24.58,6.0,2.0,2.0,13.7
+2010,straibr01,Brian Strait,PIT,D,defence,rookie,22.75,,,,13.68
+2010,shattke01,Kevin Shattenkirk,COL,D,defence,rookie,21.75,,,,13.68
+2010,boninni01,Nick Bonino,ANA,C,forward,played in 2009,22.5,9.0,6.0,6.0,13.68
+2010,obrieji01,Jim O'Brien,OTT,C,forward,rookie,21.75,,,,13.67
+2010,cohenco01,Colby Cohen,COL,D,defence,rookie,21.5,,,,13.54
+2010,desjaan01,Andrew Desjardins,SJS,C,forward,rookie,24.25,,,,13.47
+2010,hamilza01,Zach Hamill,BOS,C,forward,played in 2009,22.08,1.0,0.0,0.0,13.44
+2010,josefja01,Jacob Josefson,NJD,C,forward,rookie,19.58,,,,13.43
+2010,hartite01,Teemu Hartikainen,EDM,L,forward,rookie,20.42,,,,13.43
+2010,sulzeal01,Alexander Sulzer,NAS,D,defence,played in 2009,26.42,20.0,4.0,4.0,13.39
+2010,timmisc01,Scott Timmins,FLO,C,forward,rookie,21.08,,,,13.39
+2010,wiercpa01,Patrick Wiercioch,OTT,D,defence,rookie,20.08,,,,13.37
+2010,doornja01,Jamie Doornbosch,NYI,D,defence,rookie,20.67,,,,13.35
+2010,maciara01,Raymond Macias,COL,D,defence,back after a gap,24.08,,,,13.33
+2010,mccarjo01,John McCarthy,SJS,L,forward,played in 2009,24.17,4.0,0.0,0.0,13.31
+2010,lovejbe01,Ben Lovejoy,PIT,D,defence,played in 2009,26.67,12.0,2.0,2.0,13.29
+2010,reddoli01,Liam Reddox,EDM,L,forward,played in 2009,24.75,9.0,4.0,4.0,13.22
+2010,peterto01,Toby Petersen,DAL,C,forward,played in 2009,32.0,78.0,6.0,6.0,13.18
+2010,portech01,Chris Porter,STL,C,forward,back after a gap,26.42,,,,13.18
+2010,moorejo01,John Moore,CBS,D,defence,rookie,19.92,,,,13.15
+2010,scandma01,Marco Scandella,MIN,D,defence,rookie,20.67,,,,13.09
+2010,mcmilbr01,Brandon McMillan,ANA,L,forward,rookie,20.58,,,,13.07
+2010,bliznma01,Mario Bliznak,VAN,C,forward,played in 2009,23.58,2.0,0.0,0.0,13.05
+2010,lewistr01,Trevor Lewis,LAK,C,forward,played in 2009,23.75,5.0,0.0,0.0,13.04
+2010,gagnoaa01,Aaron Gagnon,DAL,C,forward,played in 2009,24.5,2.0,0.0,0.0,13.01
+2010,vandech01,Chris Vande Velde,EDM,C,forward,rookie,23.58,,,,12.98
+2010,parenpi01,P.A. Parenteau,NYI,L,forward,played in 2009,27.58,22.0,4.0,4.0,12.98
+2010,purcete01,Teddy Purcell,TBL,R,forward,played in 2009,25.08,60.0,10.0,10.0,12.92
+2010,skinnje01,Jeff Skinner,CAR,R,forward,rookie,18.42,,,,12.92
+2010,butlebo01,Bobby Butler,OTT,L,forward,played in 2009,23.5,2.0,0.0,0.0,12.92
+2010,seguity01,Tyler Seguin,BOS,C,forward,rookie,18.75,,,,12.91
+2010,holosjo01,Jonas Holos,COL,D,defence,rookie,23.17,,,,12.91
+2010,hensitj01,T.J. Hensick,STL,C,forward,played in 2009,24.83,7.0,0.0,0.0,12.9
+2010,skillja01,Jack Skille,CHI,R,forward,played in 2009,23.42,6.0,0.0,0.0,12.83
+2010,letesma01,Mark Letestu,PIT,C,forward,played in 2009,25.67,10.0,2.0,2.0,12.8
+2010,mauldgr01,Greg Mauldin,COL,C,forward,played in 2009,28.33,1.0,0.0,0.0,12.76
+2010,ritolma01,Mattias Ritola,TBL,C,forward,played in 2009,23.58,5.0,0.0,0.0,12.69
+2010,nodlan01,Andreas Nodl,PHI,R,forward,played in 2009,23.67,10.0,0.0,0.0,12.69
+2010,brophev01,Evan Brophey,CHI,C,forward,rookie,23.83,,,,12.66
+2010,brentti01,Tim Brent,TOR,C,forward,played in 2009,26.58,1.0,0.0,0.0,12.63
+2010,dwyerpa01,Patrick Dwyer,CAR,R,forward,played in 2009,27.33,58.0,6.0,6.0,12.61
+2010,kolarch01,Chad Kolarik,NYR,R,forward,played in 2009,24.75,2.0,0.0,0.0,12.59
+2010,condrer01,Erik Condra,OTT,R,forward,rookie,24.17,,,,12.57
+2010,spurgja01,Jared Spurgeon,MIN,D,defence,rookie,20.92,,,,12.56
+2010,millsbr01,Brad Mills,NJD,C,forward,rookie,27.42,,,,12.44
+2010,collije01,Jeremy Colliton,NYI,C,forward,back after a gap,25.75,,,,12.41
+2010,morintr01,Travis Morin,DAL,C,forward,rookie,26.75,,,,12.4
+2010,morinje01,Jeremy Morin,CHI,L,forward,rookie,19.5,,,,12.39
+2010,reavery01,Ryan Reaves,STL,R,forward,rookie,23.75,,,,12.38
+2010,deshada01,David Desharnais,MTL,C,forward,played in 2009,24.08,6.0,0.0,0.0,12.34
+2010,postmpa01,Paul Postma,WPG,D,defence,rookie,21.67,,,,12.32
+2010,bartkma01,Matt Bartkowski,BOS,D,defence,rookie,22.33,,,,12.31
+2010,sestiti01,Tim Sestito,NJD,L,forward,played in 2009,26.17,9.0,2.0,2.0,12.3
+2010,dalpeza01,Zac Dalpe,CAR,C,forward,rookie,20.92,,,,12.28
+2010,smithde05,Derek Smith,OTT,D,defence,played in 2009,26.0,2.0,0.0,0.0,12.24
+2010,wingeto01,Tommy Wingels,SJS,C,forward,rookie,22.5,,,,12.2
+2010,wilsoky01,Kyle Wilson,CBS,C,forward,played in 2009,25.83,2.0,0.0,0.0,12.2
+2010,porteke01,Kevin Porter,COL,R,forward,played in 2009,24.58,20.0,0.0,0.0,12.2
+2010,holdeni01,Nick Holden,CBS,D,defence,rookie,23.42,,,,12.18
+2010,mcmilca01,Carson McMillan,MIN,R,forward,rookie,22.08,,,,12.13
+2010,kadrina01,Nazem Kadri,TOR,C,forward,played in 2009,20.0,1.0,0.0,0.0,12.1
+2010,nielsfr01,Frans Nielsen,NYI,C,forward,played in 2009,26.5,76.0,6.0,6.0,12.05
+2010,martipa01,Paul Martin,PIT,D,defence,played in 2009,29.58,22.0,2.0,2.0,12.05
+2010,staffga01,Garrett Stafford,PHO,D,defence,back after a gap,30.75,,,,12.05
+2010,engqvan01,Andreas Engqvist,MTL,C,forward,rookie,22.83,,,,11.98
+2010,simssh01,Shane Sims,NYI,D,defence,rookie,22.5,,,,11.9
+2010,connech01,Chris Conner,PIT,R,forward,played in 2009,26.83,8.0,0.0,0.0,11.88
+2010,zherdni01,Nikolai Zherdev,PHI,R,forward,back after a gap,25.92,,,,11.83
+2010,potteco01,Corey Potter,PIT,D,defence,played in 2009,26.75,3.0,2.0,2.0,11.77
+2010,rakhsrh01,Rhett Rakhshani,NYI,R,forward,rookie,22.58,,,,11.76
+2010,geoffbl01,Blake Geoffrion,NAS,L,forward,rookie,22.67,,,,11.67
+2010,holmsbe01,Ben Holmstrom,PHI,C,forward,rookie,23.5,,,,11.59
+2010,meyerst01,Stefan Meyer,CAL,L,forward,back after a gap,25.25,,,,11.53
+2010,vandeda01,David Van der Gulik,COL,R,forward,back after a gap,27.5,,,,11.5
+2010,dibenju01,Justin DiBenedetto,NYI,L,forward,rookie,22.17,,,,11.47
+2010,obergev01,Evan Oberg,VAN,D,defence,played in 2009,22.67,2.0,0.0,0.0,11.47
+2010,petryje01,Jeff Petry,EDM,C,forward,rookie,22.83,,,,11.45
+2010,gillico01,Colton Gillies,MIN,C,forward,back after a gap,21.67,,,,11.39
+2010,aucoike01,Keith Aucoin,WAS,C,forward,played in 2009,31.92,9.0,0.0,0.0,11.33
+2010,hodgsco01,Cody Hodgson,VAN,C,forward,rookie,20.67,,,,11.21
+2010,eberljo01,Jordan Eberle,EDM,C,forward,rookie,20.42,,,,11.18
+2010,sawadra01,Raymond Sawada,DAL,R,forward,played in 2009,25.67,5.0,0.0,0.0,11.15
+2010,staplti01,Tim Stapleton,WPG,C,forward,played in 2009,28.25,6.0,2.0,2.0,11.13
+2010,gordoan01,Andrew Gordon,WAS,R,forward,played in 2009,24.83,2.0,0.0,0.0,11.1
+2010,hudleji01,Jiri Hudler,DET,C,forward,back after a gap,26.75,,,,11.06
+2010,tanevch01,Christopher Tanev,VAN,D,defence,rookie,20.83,,,,11.05
+2010,wellmca01,Casey Wellman,MIN,C,forward,played in 2009,23.0,12.0,0.0,0.0,11.03
+2010,wilsocl02,Clay Wilson,FLO,D,defence,played in 2009,27.5,2.0,0.0,0.0,10.98
+2010,stepade01,Derek Stepan,NYR,C,forward,rookie,20.33,,,,10.96
+2010,ekmanol01,Oliver Ekman-Larsson,PHO,D,defence,rookie,19.25,,,,10.93
+2010,halisma01,Matt Halischuk,NAS,R,forward,played in 2009,22.33,20.0,2.0,2.0,10.9
+2010,taormma01,Matt Taormina,NJD,D,defence,rookie,24.0,,,,10.83
+2010,kubalto01,Tomas Kubalik,CBS,R,forward,rookie,20.42,,,,10.8
+2010,bouchpi02,Pierre-Marc Bouchard,MIN,C,forward,played in 2009,26.5,1.0,2.0,2.0,10.7
+2010,leddyni01,Nick Leddy,CHI,D,defence,rookie,19.58,,,,10.56
+2010,emmerco01,Cory Emmerton,DET,C,forward,rookie,22.33,,,,10.54
+2010,gustaer01,Erik Gustafsson,PHI,D,defence,rookie,21.83,,,,10.51
+2010,tedenma01,Mattias Tedenby,NJD,L,forward,rookie,20.67,,,,10.5
+2010,benoian01,Andre Benoit,OTT,D,defence,rookie,26.33,,,,10.43
+2010,dacosst01,Stephane Da Costa,OTT,R,forward,rookie,21.25,,,,10.38
+2010,arnieja01,Jamie Arniel,BOS,C,forward,rookie,20.92,,,,10.37
+2010,muellch01,Chris Mueller,NAS,C,forward,rookie,24.58,,,,10.36
+2010,matsujo01,Jon Matsumoto,CAR,C,forward,rookie,24.0,,,,10.31
+2010,willije01,Jeremy Williams,NYR,R,forward,back after a gap,26.75,,,,10.31
+2010,klaseli01,Linus Klasen,NAS,L,forward,rookie,24.67,,,,10.28
+2010,rinalza01,Zac Rinaldo,PHI,C,forward,rookie,20.33,,,,10.2
+2010,wellwer01,Eric Wellwood,PHI,L,forward,rookie,20.58,,,,10.2
+2010,palusaa01,Aaron Palushaj,MTL,R,forward,rookie,21.08,,,,10.17
+2010,giontst01,Stephen Gionta,NJD,R,forward,rookie,27.0,,,,10.03
+2010,turcoma01,Marty Turco,CHI,G,goalie,played in 2009,35.17,53.0,10.0,10.0,10.0
+2010,fleurma01,Marc-Andre Fleury,PIT,G,goalie,played in 2009,25.92,67.0,10.0,10.0,10.0
+2010,blumjo02,Jonathon Blum,NAS,D,defence,rookie,21.75,,,,9.99
+2010,tyrelda01,Dana Tyrell,TBL,C,forward,rookie,21.5,,,,9.98
+2010,burmial01,Alexander Burmistrov,WPG,C,forward,rookie,19.0,,,,9.97
+2010,summech01,Chris Summers,PHO,D,defence,rookie,22.67,,,,9.92
+2010,zuccama01,Mats Zuccarello,NYR,L,forward,rookie,23.08,,,,9.89
+2010,thomabi01,Bill Thomas,FLO,R,forward,back after a gap,27.33,,,,9.87
+2010,turriky01,Kyle Turris,PHO,C,forward,back after a gap,21.17,,,,9.81
+2010,krugema01,Marcus Kruger,CHI,C,forward,rookie,20.42,,,,9.62
+2010,lockeco01,Corey Locke,OTT,C,forward,played in 2009,26.42,3.0,0.0,0.0,9.58
+2010,omarkli01,Linus Omark,EDM,L,forward,rookie,23.67,,,,9.54
+2010,olverma01,Mark Olver,COL,C,forward,rookie,22.75,,,,9.46
+2010,calvema01,Matt Calvert,CBS,L,forward,rookie,20.83,,,,9.21
+2010,mursaja01,Jan Mursak,DET,L,forward,rookie,22.75,,,,8.85
+2010,broditj01,T.J. Brodie,CAL,D,defence,rookie,20.33,,,,8.8
+2010,tatarto01,Tomas Tatar,DET,C,forward,rookie,19.83,,,,8.75
+2010,byronpa01,Paul Byron,BUF,C,forward,rookie,21.5,,,,8.72
+2010,priceca01,Carey Price,MTL,G,goalie,played in 2009,23.17,41.0,8.0,8.0,8.0
+2010,thomati01,Tim Thomas,BOS,G,goalie,played in 2009,36.5,43.0,8.0,8.0,8.0
+2010,pirribr01,Brandon Pirri,CHI,C,forward,rookie,19.5,,,,7.95
+2010,brodema01,Martin Brodeur,NJD,G,goalie,played in 2009,38.42,77.0,6.0,6.0,6.0
+2010,hedbejo01,Johan Hedberg,NJD,G,goalie,played in 2009,37.42,47.0,6.0,6.0,6.0
+2010,millery01,Ryan Miller,BUF,G,goalie,played in 2009,30.25,69.0,4.0,4.0,4.0
+2010,conklty01,Ty Conklin,STL,G,goalie,played in 2009,34.58,26.0,4.0,4.0,4.0
+2010,raycran01,Andrew Raycroft,DAL,G,goalie,played in 2009,30.42,21.0,4.0,4.0,4.0
+2010,kiprumi01,Miikka Kiprusoff,CAL,G,goalie,played in 2009,34.0,73.0,4.0,4.0,4.0
+2010,bryzgil01,Ilya Bryzgalov,PHO,G,goalie,played in 2009,30.33,69.0,4.0,4.0,4.0
+2010,khabini01,Nikolai Khabibulin,EDM,G,goalie,played in 2009,37.75,18.0,4.0,4.0,4.0
+2010,backsni01,Niklas Backstrom,MIN,G,goalie,played in 2009,32.67,60.0,4.0,4.0,4.0
+2010,ellisda01,Dan Ellis,TBL,G,goalie,played in 2009,30.33,31.0,4.0,4.0,4.0
+2010,gerbema01,Martin Gerber,EDM,G,goalie,back after a gap,36.08,,,,3.29
+2010,bishobe01,Ben Bishop,STL,G,goalie,back after a gap,23.92,,,,2.64
+2010,mannipe01,Peter Mannino,WPG,G,goalie,back after a gap,26.67,,,,2.56
+2010,montoal01,Al Montoya,NYI,G,goalie,back after a gap,25.67,,,,2.47
+2010,lenevda01,David LeNeveu,CBS,G,goalie,back after a gap,27.42,,,,2.37
+2010,mckenmi01,Mike McKenna,NJD,G,goalie,back after a gap,27.5,,,,2.33
+2010,lehnero01,Robin Lehner,OTT,G,goalie,rookie,19.25,,,,2.22
+2010,holtbbr01,Braden Holtby,WAS,G,goalie,rookie,21.08,,,,2.07
+2010,poulike01,Kevin Poulin,NYI,G,goalie,rookie,20.5,,,,2.01
+2010,rasktu01,Tuukka Rask,BOS,G,goalie,played in 2009,23.58,45.0,2.0,2.0,2.0
+2010,rinnepe01,Pekka Rinne,NAS,G,goalie,played in 2009,27.92,58.0,2.0,2.0,2.0
+2010,howarji01,Jimmy Howard,DET,G,goalie,played in 2009,26.58,63.0,2.0,2.0,2.0
+2010,quickjo01,Jonathan Quick,LAK,G,goalie,played in 2009,24.75,72.0,2.0,2.0,2.0
+2010,bouchbr01,Brian Boucher,PHI,G,goalie,played in 2009,33.75,33.0,2.0,2.0,2.0
+2010,lalimpa01,Patrick Lalime,BUF,G,goalie,played in 2009,36.25,16.0,2.0,2.0,2.0
+2010,garonma01,Mathieu Garon,CBS,G,goalie,played in 2009,32.75,35.0,2.0,2.0,2.0
+2010,auldal01,Alex Auld,MTL,G,goalie,played in 2009,29.75,24.0,2.0,2.0,2.0
+2010,dipieri01,Rick DiPietro,NYI,G,goalie,played in 2009,29.08,8.0,2.0,2.0,2.0
+2010,masonst01,Steve Mason,CBS,G,goalie,played in 2009,22.42,58.0,2.0,2.0,2.0
+2010,leclapa01,Pascal Leclaire,OTT,G,goalie,played in 2009,27.92,34.0,2.0,2.0,2.0
+2010,gustajo01,Jonas Gustavsson,TOR,G,goalie,played in 2009,26.0,42.0,2.0,2.0,2.0
+2010,bironma01,Martin Biron,NYR,G,goalie,played in 2009,33.17,29.0,2.0,2.0,2.0
+2010,gigueje01,Jean-Sebastien Giguere,TOR,G,goalie,played in 2009,33.42,35.0,2.0,2.0,2.0
+2010,emeryra01,Ray Emery,ANA,G,goalie,played in 2009,28.08,29.0,2.0,2.0,2.0
+2010,bobrose01,Sergei Bobrovsky,PHI,G,goalie,rookie,22.08,,,,1.98
+2010,karlshe01,Henrik Karlsson,CAL,G,goalie,rookie,26.92,,,,1.97
+2010,koskimi01,Mikko Koskinen,NYI,G,goalie,rookie,22.25,,,,1.96
+2010,reimeja01,James Reimer,TOR,G,goalie,rookie,22.58,,,,1.96
+2010,lawsona01,Nathan Lawson,NYI,G,goalie,rookie,27.08,,,,1.93
+2010,pielmti01,Timo Pielmeier,ANA,G,goalie,rookie,21.25,,,,1.92
+2010,marksja02,Jacob Markstrom,FLO,G,goalie,rookie,20.75,,,,1.89
+2010,bachmri01,Richard Bachman,DAL,G,goalie,rookie,23.25,,,,1.89
+2010,lindban01,Anders Lindback,NAS,G,goalie,rookie,22.42,,,,1.89
+2010,dekanma01,Mark Dekanich,NAS,G,goalie,rookie,24.42,,,,1.85
+2010,staloal01,Alex Stalock,SJS,G,goalie,rookie,23.25,,,,1.81
+2010,mccolth01,Thomas McCollum,DET,G,goalie,rookie,20.83,,,,1.8
+2010,desjace01,Cedrick Desjardins,TBL,G,goalie,rookie,25.08,,,,1.78
+2010,pavelon01,Ondrej Pavelec,WPG,G,goalie,played in 2009,23.17,42.0,0.0,0.0,0.0
+2010,macdojo01,Joey MacDonald,DET,G,goalie,played in 2009,30.67,6.0,0.0,0.0,0.0
+2010,osgooch01,Chris Osgood,DET,G,goalie,played in 2009,37.92,23.0,0.0,0.0,0.0
+2010,masonch02,Chris Mason,WPG,G,goalie,played in 2009,34.5,61.0,0.0,0.0,0.0
+2010,schneco01,Cory Schneider,VAN,G,goalie,played in 2009,24.58,2.0,0.0,0.0,0.0
+2010,dubnyde01,Devan Dubnyk,EDM,G,goalie,played in 2009,24.42,19.0,0.0,0.0,0.0
+2010,peterju01,Justin Peters,CAR,G,goalie,played in 2009,24.17,9.0,0.0,0.0,0.0
+2010,halakja01,Jaroslav Halak,STL,G,goalie,played in 2009,25.42,45.0,0.0,0.0,0.0
+2010,enrotjh01,Jhonas Enroth,BUF,G,goalie,played in 2009,22.33,1.0,0.0,0.0,0.0
+2010,lundqhe01,Henrik Lundqvist,NYR,G,goalie,played in 2009,28.58,73.0,0.0,0.0,0.0
+2010,wardca01,Cam Ward,CAR,G,goalie,played in 2009,26.67,47.0,0.0,0.0,0.0
+2010,bernijo01,Jonathan Bernier,LAK,G,goalie,played in 2009,22.17,3.0,0.0,0.0,0.0
+2010,niittan01,Antero Niittymaki,SJS,G,goalie,played in 2009,30.33,49.0,0.0,0.0,0.0
+2010,elliobr01,Brian Elliott,OTT,G,goalie,played in 2009,25.5,55.0,0.0,0.0,0.0
+2010,luongro01,Roberto Luongo,VAN,G,goalie,played in 2009,31.5,68.0,0.0,0.0,0.0
+2010,crawfco01,Corey Crawford,CHI,G,goalie,played in 2009,25.83,1.0,0.0,0.0,0.0
+2010,lehtoka01,Kari Lehtonen,DAL,G,goalie,played in 2009,26.92,12.0,0.0,0.0,0.0
+2010,johnsch02,Chad Johnson,NYR,G,goalie,played in 2009,24.33,5.0,0.0,0.0,0.0
+2010,johnsbr02,Brent Johnson,PIT,G,goalie,played in 2009,33.58,23.0,0.0,0.0,0.0
+2010,hillejo01,Jonas Hiller,ANA,G,goalie,played in 2009,28.67,59.0,0.0,0.0,0.0
+2010,labarja01,Jason Labarbera,PHO,G,goalie,played in 2009,30.75,17.0,0.0,0.0,0.0
+2010,climima01,Matt Climie,PHO,G,goalie,played in 2009,27.67,1.0,0.0,0.0,0.0
+2010,theodjo01,Jose Theodore,MIN,G,goalie,played in 2009,34.08,47.0,0.0,0.0,0.0
+2010,mcelhcu01,Curtis McElhinney,ANA,G,goalie,played in 2009,27.42,20.0,0.0,0.0,0.0
+2010,clemmsc01,Scott Clemmensen,FLO,G,goalie,played in 2009,33.25,23.0,0.0,0.0,0.0
+2010,leighmi01,Michael Leighton,PHI,G,goalie,played in 2009,29.42,34.0,0.0,0.0,0.0
+2010,varlasi01,Semyon Varlamov,WAS,G,goalie,played in 2009,22.5,26.0,0.0,0.0,0.0
+2010,vokouto01,Tomas Vokoun,FLO,G,goalie,played in 2009,34.25,63.0,0.0,0.0,0.0
+2010,budajpe01,Peter Budaj,COL,G,goalie,played in 2009,28.08,15.0,0.0,0.0,0.0
+2010,brodemi01,Mike Brodeur,OTT,G,goalie,played in 2009,27.58,3.0,0.0,0.0,0.0
+2010,khudoan01,Anton Khudobin,MIN,G,goalie,played in 2009,24.42,2.0,0.0,0.0,0.0
+2010,neuvimi01,Michal Neuvirth,WAS,G,goalie,played in 2009,22.58,17.0,0.0,0.0,0.0
+2010,niemian02,Antti Niemi,SJS,G,goalie,played in 2009,27.17,39.0,0.0,0.0,0.0

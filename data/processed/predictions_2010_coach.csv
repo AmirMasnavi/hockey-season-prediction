@@ -1,0 +1,31 @@
+year,risk_rank,name,tmID,start_coach,p_coach_change,flagged,top_k,coach_new,coach_tenure,coach_career_pct,rank_2009
+2010,1,Washington Capitals,WAS,boudrbr01c,0.7321,1,1,0.0,3,0.6889,1
+2010,2,New York Islanders,NYI,gordosc01c,0.4616,1,1,0.0,2,0.4268,26
+2010,3,Anaheim Ducks,AND,carlyra01c,0.3825,1,1,0.0,5,0.5976,17
+2010,4,Nashville Predators,NAS,trotzba01c,0.3596,1,1,0.0,11,0.5105,10
+2010,5,Tampa Bay Lightning,TBL,bouchgu01c,0.3158,1,1,1.0,0,,24
+2010,6,Carolina Hurricanes,CAR,mauripa01c,0.2739,1,1,0.0,2,0.4913,24
+2010,7,Toronto Maple Leafs,TOR,wilsoro02c,0.2348,0,0,0.0,2,0.5251,29
+2010,8,New Jersey Devils,NJD,maclejo01c,0.232,0,0,1.0,0,,5
+2010,9,Florida Panthers,FLO,deboepe01c,0.2162,0,0,0.0,2,0.5183,28
+2010,10,Columbus Blue Jackets,CBS,arniesc01c,0.2015,0,0,1.0,0,,26
+2010,11,Boston Bruins,BOS,juliecl01c,0.1945,0,0,0.0,3,0.5816,14
+2010,12,Minnesota Wild,MIN,richato01c,0.1877,0,0,0.0,1,0.5122,22
+2010,13,St. Louis Blues,STL,payneda01c,0.1815,0,0,0.0,1,0.5952,15
+2010,14,Edmonton Oilers,EDM,renneto01c,0.1713,0,0,1.0,0,0.5339,30
+2010,15,Los Angeles Kings,LAK,murrate01c,0.171,0,0,0.0,2,0.5488,8
+2010,16,Dallas Stars,DAL,crawfma01c,0.1616,0,0,0.0,1,0.5426,18
+2010,17,Vancouver Canucks,VAN,vigneal01c,0.1613,0,0,0.0,4,0.5463,5
+2010,18,Montreal Canadiens,MTL,martija02c,0.1565,0,0,0.0,1,0.5411,18
+2010,19,New York Rangers,NYR,tortojo01c,0.1563,0,0,0.0,2,0.5047,21
+2010,20,Colorado Avalanche,COL,saccojo01c,0.1397,0,0,0.0,1,0.5793,12
+2010,21,San Jose Sharks,SJS,mclelto01c,0.1302,0,0,0.0,2,0.7012,2
+2010,22,Pittsburgh Penguins,PIT,bylsmda01c,0.1221,0,0,0.0,2,0.6589,8
+2010,23,Calgary Flames,CAL,suttebr02c,0.1116,0,0,0.0,1,0.5996,15
+2010,24,Ottawa Senators,OTT,clousco01c,0.1099,0,0,0.0,2,0.5862,13
+2010,25,Atlanta Thrashers,ATL,ramsacr01c,0.0989,0,0,1.0,0,0.3878,23
+2010,26,Detroit Red Wings,DET,babcomi01c,0.0834,0,0,0.0,5,0.6298,7
+2010,27,Phoenix Coyotes,PHO,tippeda01c,0.0685,0,0,0.0,1,0.6167,4
+2010,28,Philadelphia Flyers,PHI,laviope01c,0.0658,0,0,0.0,1,0.5496,18
+2010,29,Buffalo Sabres,BUF,ruffli01c,0.0613,0,0,0.0,12,0.5528,10
+2010,30,Chicago Blackhawks,CHI,quennjo01c,0.0407,0,0,0.0,2,0.5951,3

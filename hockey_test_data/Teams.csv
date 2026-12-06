@@ -1,0 +1,31 @@
+year,lgID,tmID,franchID,confID,divID,name
+2010,NHL,AND,ANA,WC,PC,Anaheim Ducks
+2010,NHL,ATL,WPG,EC,SE,Atlanta Thrashers
+2010,NHL,BOS,BOS,EC,NE,Boston Bruins
+2010,NHL,BUF,BUF,EC,NE,Buffalo Sabres
+2010,NHL,CAL,CAL,WC,NW,Calgary Flames
+2010,NHL,CAR,CAR,EC,SE,Carolina Hurricanes
+2010,NHL,CBS,CBS,WC,CE,Columbus Blue Jackets
+2010,NHL,CHI,CHI,WC,CE,Chicago Blackhawks
+2010,NHL,COL,COL,WC,NW,Colorado Avalanche
+2010,NHL,DAL,DAL,WC,PC,Dallas Stars
+2010,NHL,DET,DET,WC,CE,Detroit Red Wings
+2010,NHL,EDM,EDM,WC,NW,Edmonton Oilers
+2010,NHL,FLO,FLO,EC,SE,Florida Panthers
+2010,NHL,LAK,LAK,WC,PC,Los Angeles Kings
+2010,NHL,MIN,MIN,WC,NW,Minnesota Wild
+2010,NHL,MTL,MTL,EC,NE,Montreal Canadiens
+2010,NHL,NAS,NAS,WC,CE,Nashville Predators
+2010,NHL,NJD,NJD,EC,AT,New Jersey Devils
+2010,NHL,NYI,NYI,EC,AT,New York Islanders
+2010,NHL,NYR,NYR,EC,AT,New York Rangers
+2010,NHL,OTT,OTT,EC,NE,Ottawa Senators
+2010,NHL,PHI,PHI,EC,AT,Philadelphia Flyers
+2010,NHL,PHO,PHO,WC,PC,Phoenix Coyotes
+2010,NHL,PIT,PIT,EC,AT,Pittsburgh Penguins
+2010,NHL,SJS,SJS,WC,PC,San Jose Sharks
+2010,NHL,STL,STL,WC,CE,St. Louis Blues
+2010,NHL,TBL,TBL,EC,SE,Tampa Bay Lightning
+2010,NHL,TOR,TOR,EC,NE,Toronto Maple Leafs
+2010,NHL,VAN,VAN,WC,NW,Vancouver Canucks
+2010,NHL,WAS,WAS,EC,SE,Washington Capitals

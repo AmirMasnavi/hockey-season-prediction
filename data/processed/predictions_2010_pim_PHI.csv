@@ -1,0 +1,29 @@
+year,playerID,player,open_franchID,pos,pos_group,history,age,prev_gp,prev_pim,persistence,pred_pim
+2010,carcida01,Daniel Carcillo,PHI,L,forward,played in 2009,25.75,76.0,207.0,207.0,211.45
+2010,hartnsc01,Scott Hartnell,PHI,R,forward,played in 2009,28.5,81.0,155.0,155.0,114.12
+2010,shelljo01,Jody Shelley,PHI,L,forward,played in 2009,34.67,57.0,115.0,115.0,85.03
+2010,walkema01,Matt Walker,PHI,D,defence,played in 2009,30.5,66.0,90.0,90.0,78.79
+2010,richami02,Mike Richards,PHI,C,forward,played in 2009,25.67,82.0,79.0,79.0,64.78
+2010,coburbr01,Braydon Coburn,PHI,D,defence,played in 2009,25.67,81.0,54.0,54.0,58.35
+2010,prongch01,Chris Pronger,PHI,D,defence,played in 2009,36.0,82.0,79.0,79.0,57.6
+2010,odonnse01,Sean O'Donnell,PHI,D,defence,played in 2009,39.0,78.0,70.0,70.0,55.18
+2010,meszaan01,Andrej Meszaros,PHI,D,defence,played in 2009,25.0,81.0,50.0,50.0,53.31
+2010,brierda01,Danny Briere,PHI,C,forward,played in 2009,33.0,75.0,71.0,71.0,51.95
+2010,poweda01,Darroll Powe,PHI,C,forward,played in 2009,25.33,63.0,54.0,54.0,50.06
+2010,carteje01,Jeff Carter,PHI,C,forward,played in 2009,25.75,74.0,38.0,38.0,42.37
+2010,timonki01,Kimmo Timonen,PHI,D,defence,played in 2009,35.58,82.0,50.0,50.0,37.88
+2010,vanrija01,James Van Riemsdyk,PHI,L,forward,played in 2009,21.42,78.0,30.0,30.0,30.25
+2010,carlema01,Matt Carle,PHI,D,defence,played in 2009,26.08,80.0,16.0,16.0,26.16
+2010,giroucl01,Claude Giroux,PHI,R,forward,played in 2009,22.75,82.0,23.0,23.0,25.13
+2010,bartuos01,Oskars Bartulis,PHI,D,defence,played in 2009,23.75,53.0,28.0,28.0,24.37
+2010,bettsbl01,Blair Betts,PHI,C,forward,played in 2009,30.67,63.0,14.0,14.0,19.94
+2010,leinovi01,Ville Leino,PHI,L,forward,played in 2009,27.0,55.0,10.0,10.0,14.66
+2010,nodlan01,Andreas Nodl,PHI,R,forward,played in 2009,23.67,10.0,0.0,0.0,12.69
+2010,zherdni01,Nikolai Zherdev,PHI,R,forward,back after a gap,25.92,,,,11.83
+2010,holmsbe01,Ben Holmstrom,PHI,C,forward,rookie,23.5,,,,11.59
+2010,gustaer01,Erik Gustafsson,PHI,D,defence,rookie,21.83,,,,10.51
+2010,rinalza01,Zac Rinaldo,PHI,C,forward,rookie,20.33,,,,10.2
+2010,wellwer01,Eric Wellwood,PHI,L,forward,rookie,20.58,,,,10.2
+2010,bouchbr01,Brian Boucher,PHI,G,goalie,played in 2009,33.75,33.0,2.0,2.0,2.0
+2010,bobrose01,Sergei Bobrovsky,PHI,G,goalie,rookie,22.08,,,,1.98
+2010,leighmi01,Michael Leighton,PHI,G,goalie,played in 2009,29.42,34.0,0.0,0.0,0.0
